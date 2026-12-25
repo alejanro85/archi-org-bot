@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Шахватов • A33. Глубокая переработка древесины" id="id-fbadbfcfea5d4f459da0f7871974d7f2" version="5.0.0">
+  <folder name="Strategy" id="id-38a9c674a8d243ad84c1231f2a9a9f05" type="strategy"/>
+  <folder name="Business" id="id-16f10a548b3a4928b8b83746519c2136" type="business">
+    <element xsi:type="archimate:BusinessRole" name="Оператор линии" id="id-068017c76b5d440da8ff81d29f627aec"/>
+    <element xsi:type="archimate:BusinessRole" name="Мастер смены" id="id-4acb4dd633b74e5a915f9c0255899071"/>
+    <element xsi:type="archimate:BusinessProcess" name="A34 · Повторно проверить&#xA;качество партии" id="id-7e2dc62ef99a41caa16157288c76bc78"/>
+    <element xsi:type="archimate:BusinessProcess" name="A1 · Подготовить&#xA;управленческий отчёт" id="id-d1130c20dcde4183b20d99e09ce88da6"/>
+    <element xsi:type="archimate:BusinessService" name="Выдача задания&#xA;на производство" id="id-2f1c43b5c88f4159b09d5f9eec7b4d20"/>
+    <element xsi:type="archimate:BusinessService" name="Уведомление о браке&#xA;после выпуска" id="id-70872c21cb9445febb2aa7b034a2ec0f"/>
+    <element xsi:type="archimate:BusinessService" name="Передача продукции&#xA;на проверку" id="id-fd39db0268434d4ca7f8ab9986e8f9cc"/>
+    <element xsi:type="archimate:BusinessService" name="Сводка о выпуске&#xA;и качестве за смену" id="id-46454509ce824dffa131bb032ffdc21b"/>
+    <element xsi:type="archimate:BusinessProcess" name="A33.1 · Принять всё сырьё&#xA;и вручную составить&#xA;задание" id="id-cb6e4cc710ed42f8a84d022038eb8e6a">
+      <documentation>Начало работы зависит от поступления обеих групп сырья из A32. Технолог вручную сопоставляет план, остатки и технологические карты. Связи с ERP нет.</documentation>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="A33.2–A33.6 · Настроить&#xA;линии, выпустить партию&#xA;и проверить параметры" id="id-ea2e0a21c3f644b782dbb6668f8419d4">
+      <documentation>A33.2 — общая подготовка. A33.3–A33.5 — выпуск фанеры, плит MDF и ДСП, целлюлозы и бумаги по плану. A33.6 — контроль после завершения выпуска. Брак цеха или возврат A34 направляется мастеру на A33.8.</documentation>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="A33.7 · Упаковать&#xA;и промаркировать&#xA;продукцию" id="id-bc570ae92b68402991ea5649c0550f59">
+      <documentation>На упаковку поступает годная продукция. После маркировки партия передаётся A34, где параметры проверяют повторно.</documentation>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="После A33.7 · Вручную&#xA;свести данные о выпуске&#xA;и качестве" id="id-64782698f1a143359700409eb02977dc">
+      <documentation>Сбор сведений следует за A33.7 и не имеет собственного номера в исходной схеме. Данные собирают вручную и передают A1 и A34.</documentation>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="A34 · Выборочно проверить&#xA;партию по паспорту" id="id-a299c0bf021a448c8a90bce744cbade4"/>
+    <element xsi:type="archimate:BusinessService" name="Оповещение о нетиповом&#xA;отклонении на линии" id="id-a1f4ec233b534a169e3d71ac61020350"/>
+    <element xsi:type="archimate:BusinessService" name="Передача продукции&#xA;с паспортом партии" id="id-213b1b99713848a1965d1246dbb6c4e3"/>
+    <element xsi:type="archimate:BusinessService" name="Отчёт о выпуске, качестве&#xA;и отклонениях" id="id-172363c7bbd84ebbadba21153c051e07"/>
+    <element xsi:type="archimate:BusinessProcess" name="A33.1 · Сформировать&#xA;задание автоматически&#xA;по плану и остаткам" id="id-6158086aa8204fdb9967e5eb1f39646d">
+      <documentation>Пуск по приходу пиломатериалов. ERP рассчитывает задание по плану, остаткам и техкартам и передаёт его в MES.</documentation>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="A33.2–A33.6 · Подготовить&#xA;линии и сырьё, проверять&#xA;параметры при выпуске" id="id-c2da4cb6b54648b4a46e39e7fe1544c4">
+      <documentation>A33.2 — наладка каждой линии. Параллельно A33.3 резервирует и подаёт сырьё. A33.4 — выпуск с контролем MES. По регламенту оператор корректирует режим на A33.5, мастер решает исключения на A33.6. Доработка возвращается на свою линию без общей переналадки.</documentation>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="A33.7–A33.8 · Упаковать&#xA;партию, нанести этикетку&#xA;и оформить паспорт" id="id-a65b18f18a8e49ee9dbecca05210c2ea">
+      <documentation>A33.7 — упаковка и маркировка с автоматической печатью этикеток из ERP. A33.8 — электронный паспорт связывает идентификатор партии, выпуск и результаты контроля. A34 использует его для выборочной проверки.</documentation>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="A33.8–A33.9 · Учесть&#xA;выпуск и проанализировать&#xA;отклонения" id="id-c404554f8f82476f905dc1027494638a">
+      <documentation>На A33.8 результаты выпуска и контроля передаются в ERP. На A33.9 технолог анализирует отклонения по данным MES и актуализирует технологические карты для следующих заданий.</documentation>
+    </element>
+  </folder>
+  <folder name="Application" id="id-a3000150e7d5405091d9b32029928d3f" type="application">
+    <element xsi:type="archimate:ApplicationService" name="Заполнение бланка&#xA;задания" id="id-755e5042a19a4bd882f8108c8429acb5">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:ApplicationService" name="Ввод результатов&#xA;замеров вручную" id="id-c64b2242bedd4cdb9a841ca20c487d1b">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:ApplicationService" name="Печать этикетки&#xA;по шаблону" id="id-267c6c6e00ba489e8a7c817c12962419">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:ApplicationService" name="Сведение сменных&#xA;ведомостей" id="id-baffa367c32e4a408d82492c6a1f87b9">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:ApplicationComponent" name="Табличный редактор&#xA;технолога" id="id-94cae5bc995c47d392105f51d1cb9d57">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:ApplicationComponent" name="Электронный журнал&#xA;контроля качества" id="id-6c8c03ffcb3c4c3a9680af9ace7484c3">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:ApplicationComponent" name="Редактор этикеток" id="id-49c653f84c8345a3b17b5cd46edda2e2">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:ApplicationComponent" name="Табличный редактор&#xA;мастера смены" id="id-cb55284e965d4cda88aabcf7f3647c26">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:ApplicationService" name="Расчёт задания по плану,&#xA;остаткам и техкартам" id="id-15209ee5b6424f0eac7ae2a348bcc46f"/>
+    <element xsi:type="archimate:ApplicationService" name="Сравнение показаний&#xA;с допусками на линии" id="id-d8bde1ccfad34545920375ac2a09bb1d"/>
+    <element xsi:type="archimate:ApplicationService" name="Формирование электронного&#xA;паспорта партии" id="id-590e193f17784bffa359fb859f8ae8f7"/>
+    <element xsi:type="archimate:ApplicationService" name="Учёт выпуска и анализ&#xA;данных MES" id="id-642c2ddce413422e873d06812ed4df5d"/>
+    <element xsi:type="archimate:ApplicationComponent" name="ERP · Планирование&#xA;производства" id="id-8ad07e763917400693113b592263553f"/>
+    <element xsi:type="archimate:ApplicationComponent" name="MES · Управление&#xA;производством" id="id-83978a020505443f9628664d5b63e886"/>
+    <element xsi:type="archimate:ApplicationComponent" name="MES · Учёт партий&#xA;и качества" id="id-f5a3a1ee1e8e4293b4f926f76f6979ea"/>
+    <element xsi:type="archimate:ApplicationComponent" name="ERP · Производственный&#xA;учёт" id="id-e5a2bca1344a4eb7a236017e81391199"/>
+  </folder>
+  <folder name="Technology &amp; Physical" id="id-74807d5c9206431d900744e4f48a59aa" type="technology">
+    <element xsi:type="archimate:TechnologyService" name="Хранение файлов&#xA;с заданиями" id="id-ed946566fc8f4a379772d3db715c339b">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:TechnologyService" name="Локальная запись&#xA;замеров" id="id-f50ca76b869445d9b0ca5e203bf41458">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:TechnologyService" name="Печать этикеток&#xA;на рабочем месте" id="id-ad2df3a2af674eed90f1cf9d756b94d6">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:TechnologyService" name="Хранение файлов&#xA;со сводками" id="id-3a2824c7ee3f4470ac4b5b333406241a">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:Device" name="Компьютер технолога" id="id-be243af64aaf4704bea18e7d2be8bbb8">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:Device" name="Терминал оператора" id="id-cae6f53042854576bedf409d667b7e77">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:Device" name="Принтер этикеток" id="id-16ef6667cb0b43e6a83523b774c96257">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:Device" name="Компьютер мастера" id="id-080717c572a24432b9470d70f24aa34e">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:TechnologyService" name="Выполнение расчётов&#xA;и хранение плана" id="id-c57228656e4e447b815be1c6a732e3b9">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:TechnologyService" name="Сбор и передача&#xA;показаний датчиков" id="id-b29376c5ba8c4ddb9d511a4242feb1d4">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:TechnologyService" name="Хранение истории&#xA;каждой партии" id="id-214fe66df105446c93c57ddce548146e">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:TechnologyService" name="Обмен данными&#xA;между MES и ERP" id="id-53a64e4abb634d1bb95e93d2a8a53707">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:Node" name="Сервер ERP" id="id-808a0857b4e447ada49f0c31ca3255a2">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:Device" name="Контроллер линии&#xA;с датчиками" id="id-2e7f262016ed4c00b6e010196d9d2a92">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:Node" name="Сервер MES" id="id-28bff8eee3a14df7a6cb5c28ccae6b35">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+    <element xsi:type="archimate:Node" name="Узел интеграции ERP и MES" id="id-882157ea28b445b9b46fcca35f4a1ca1">
+      <property key="Статус" value="Учебное допущение о технической реализации"/>
+    </element>
+  </folder>
+  <folder name="Motivation" id="id-31ea9255728b4384aa14019aa54daabc" type="motivation"/>
+  <folder name="Implementation &amp; Migration" id="id-62eb016a08f441caae32372c774072cd" type="implementation_migration"/>
+  <folder name="Other" id="id-a978d14afd014e9f9eeda580f975d620" type="other"/>
+  <folder name="Relations" id="id-7ee06450677e45aa9540bacdaac86c7f" type="relations">
+    <element xsi:type="archimate:ServingRelationship" id="id-4cbacfc203344294b097b539fcde4b73" source="id-2f1c43b5c88f4159b09d5f9eec7b4d20" target="id-068017c76b5d440da8ff81d29f627aec"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-bfc4a787dffb450fa981ecbbf2a79a4c" source="id-70872c21cb9445febb2aa7b034a2ec0f" target="id-4acb4dd633b74e5a915f9c0255899071"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-0b580041d2f84dce8be31690d81b00dd" source="id-fd39db0268434d4ca7f8ab9986e8f9cc" target="id-7e2dc62ef99a41caa16157288c76bc78"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-fa3a0400446e431fa7abc6e0671200cb" source="id-46454509ce824dffa131bb032ffdc21b" target="id-d1130c20dcde4183b20d99e09ce88da6"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-3700be59afaf4bb980a1150b193dff1c" source="id-cb6e4cc710ed42f8a84d022038eb8e6a" target="id-2f1c43b5c88f4159b09d5f9eec7b4d20"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-ed3b118dbae8421089c281dfda3ecc2c" source="id-ea2e0a21c3f644b782dbb6668f8419d4" target="id-70872c21cb9445febb2aa7b034a2ec0f"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-1448c374bca14ea997c8f8a5a164c8e5" source="id-bc570ae92b68402991ea5649c0550f59" target="id-fd39db0268434d4ca7f8ab9986e8f9cc"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-d7cf84f5a23546a8933ff5e3fa3c5a73" source="id-64782698f1a143359700409eb02977dc" target="id-46454509ce824dffa131bb032ffdc21b"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-0e0b4a9a9c3a4cb68da182d143bf30e0" source="id-755e5042a19a4bd882f8108c8429acb5" target="id-cb6e4cc710ed42f8a84d022038eb8e6a"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-4d5922afa479444da9b2909e3b537bef" source="id-c64b2242bedd4cdb9a841ca20c487d1b" target="id-ea2e0a21c3f644b782dbb6668f8419d4"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-e0bc427dec2c410e8a9087200b69aa51" source="id-267c6c6e00ba489e8a7c817c12962419" target="id-bc570ae92b68402991ea5649c0550f59"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-bcf0d9b800d546b9865e4fe7bfca72cb" source="id-baffa367c32e4a408d82492c6a1f87b9" target="id-64782698f1a143359700409eb02977dc"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-e745253a813a41f6ab05fd6390ee4593" source="id-94cae5bc995c47d392105f51d1cb9d57" target="id-755e5042a19a4bd882f8108c8429acb5"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-ae2dffdfca7e4bee9be8ffb7b0c75b59" source="id-6c8c03ffcb3c4c3a9680af9ace7484c3" target="id-c64b2242bedd4cdb9a841ca20c487d1b"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-948ee3ce09ba49fda5a477c33b615a23" source="id-49c653f84c8345a3b17b5cd46edda2e2" target="id-267c6c6e00ba489e8a7c817c12962419"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-1aaca8fd2bc7460db029f8255ee67fd7" source="id-cb55284e965d4cda88aabcf7f3647c26" target="id-baffa367c32e4a408d82492c6a1f87b9"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-f20b86f43f354d64a0a41ba0d91dec24" source="id-ed946566fc8f4a379772d3db715c339b" target="id-94cae5bc995c47d392105f51d1cb9d57"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-821ba94b7c96479eb7c20f0125ec16e5" source="id-f50ca76b869445d9b0ca5e203bf41458" target="id-6c8c03ffcb3c4c3a9680af9ace7484c3"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-930722a899934316bc409608e4ce7edc" source="id-ad2df3a2af674eed90f1cf9d756b94d6" target="id-49c653f84c8345a3b17b5cd46edda2e2"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-5608857f08c2440c98de85d9b2148b71" source="id-3a2824c7ee3f4470ac4b5b333406241a" target="id-cb55284e965d4cda88aabcf7f3647c26"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-31fbf05193484b5dbe838ca08f8cf02e" source="id-be243af64aaf4704bea18e7d2be8bbb8" target="id-ed946566fc8f4a379772d3db715c339b"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-0ac547e9e87945b4b7067b80c17db936" source="id-cae6f53042854576bedf409d667b7e77" target="id-f50ca76b869445d9b0ca5e203bf41458"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-ff8687d6b3124ee497c95f99a78ebdc5" source="id-16ef6667cb0b43e6a83523b774c96257" target="id-ad2df3a2af674eed90f1cf9d756b94d6"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-013c48951d19468a93bddd51d7e76298" source="id-080717c572a24432b9470d70f24aa34e" target="id-3a2824c7ee3f4470ac4b5b333406241a"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="id-81d87167df464207a303a3b06ec3e3f1" source="id-cb6e4cc710ed42f8a84d022038eb8e6a" target="id-ea2e0a21c3f644b782dbb6668f8419d4">
+      <documentation>Задание выдано.</documentation>
+    </element>
+    <element xsi:type="archimate:TriggeringRelationship" id="id-d93d2a39ab3b4634995beda81ad757e9" source="id-ea2e0a21c3f644b782dbb6668f8419d4" target="id-bc570ae92b68402991ea5649c0550f59">
+      <documentation>Параметры в норме.</documentation>
+    </element>
+    <element xsi:type="archimate:TriggeringRelationship" id="id-7d3fbf26561e4e50b4d2471b3903ca98" source="id-bc570ae92b68402991ea5649c0550f59" target="id-64782698f1a143359700409eb02977dc">
+      <documentation>Партия оформлена.</documentation>
+    </element>
+    <element xsi:type="archimate:ServingRelationship" id="id-40d6ead3a5064355bf23ab5d3153586e" source="id-a1f4ec233b534a169e3d71ac61020350" target="id-4acb4dd633b74e5a915f9c0255899071"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-962e87e752404c91bc349a9f0ae5d61e" source="id-213b1b99713848a1965d1246dbb6c4e3" target="id-a299c0bf021a448c8a90bce744cbade4"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-7f1acb3d4b8e4126b8d06a3b26c20b03" source="id-172363c7bbd84ebbadba21153c051e07" target="id-d1130c20dcde4183b20d99e09ce88da6"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-1eb0dcb8a57549cdb65b362187a6e129" source="id-6158086aa8204fdb9967e5eb1f39646d" target="id-2f1c43b5c88f4159b09d5f9eec7b4d20"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-523b601a1ba349419e211e3ec48879a5" source="id-c2da4cb6b54648b4a46e39e7fe1544c4" target="id-a1f4ec233b534a169e3d71ac61020350"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-f1f407985cef4d52b0c372c3ec216d64" source="id-a65b18f18a8e49ee9dbecca05210c2ea" target="id-213b1b99713848a1965d1246dbb6c4e3"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-382e737798d546d8ab57c50386cae572" source="id-c404554f8f82476f905dc1027494638a" target="id-172363c7bbd84ebbadba21153c051e07"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-652cd8ef2a37489eabb37ac9e09a862c" source="id-15209ee5b6424f0eac7ae2a348bcc46f" target="id-6158086aa8204fdb9967e5eb1f39646d"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-65d45130786d4a4d8a8aa04f3bbd88a7" source="id-d8bde1ccfad34545920375ac2a09bb1d" target="id-c2da4cb6b54648b4a46e39e7fe1544c4"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-85faa3adbc7a477e85b7e9541a56ea90" source="id-590e193f17784bffa359fb859f8ae8f7" target="id-a65b18f18a8e49ee9dbecca05210c2ea"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-76a792dfd0684d02bd89c69e7dd1ec03" source="id-642c2ddce413422e873d06812ed4df5d" target="id-c404554f8f82476f905dc1027494638a"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-77a6830b4bcd455dbc60da2eb56eff0a" source="id-8ad07e763917400693113b592263553f" target="id-15209ee5b6424f0eac7ae2a348bcc46f"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-cc4f73e059a5434690d328e4c5bd7028" source="id-83978a020505443f9628664d5b63e886" target="id-d8bde1ccfad34545920375ac2a09bb1d"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-6bec45c653a74bcaa53ec20e5ad74bcf" source="id-f5a3a1ee1e8e4293b4f926f76f6979ea" target="id-590e193f17784bffa359fb859f8ae8f7"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-bdc731d9f0ee4998b1112179cd8a4902" source="id-e5a2bca1344a4eb7a236017e81391199" target="id-642c2ddce413422e873d06812ed4df5d"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-dd7f6bd34c1442e09b9ffe1680463724" source="id-c57228656e4e447b815be1c6a732e3b9" target="id-8ad07e763917400693113b592263553f"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-c288ceb4061444398b007d0c7b437d7f" source="id-b29376c5ba8c4ddb9d511a4242feb1d4" target="id-83978a020505443f9628664d5b63e886"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-3f5674d3d5714e588cf0803ad88b7805" source="id-214fe66df105446c93c57ddce548146e" target="id-f5a3a1ee1e8e4293b4f926f76f6979ea"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-4ce4741f5457426293b18033b2dfc0c2" source="id-53a64e4abb634d1bb95e93d2a8a53707" target="id-e5a2bca1344a4eb7a236017e81391199"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-d5ff365486394500910499662259f5df" source="id-808a0857b4e447ada49f0c31ca3255a2" target="id-c57228656e4e447b815be1c6a732e3b9"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-8c1df86d82d74baf9b04047c6ea4e084" source="id-2e7f262016ed4c00b6e010196d9d2a92" target="id-b29376c5ba8c4ddb9d511a4242feb1d4"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-562b69dee2a246e09e446d4c8702ad10" source="id-28bff8eee3a14df7a6cb5c28ccae6b35" target="id-214fe66df105446c93c57ddce548146e"/>
+    <element xsi:type="archimate:RealizationRelationship" id="id-62f71d52392d49899d9142f984b25705" source="id-882157ea28b445b9b46fcca35f4a1ca1" target="id-53a64e4abb634d1bb95e93d2a8a53707"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="id-8bb1adb3824a436baa1256680656cd9f" source="id-6158086aa8204fdb9967e5eb1f39646d" target="id-c2da4cb6b54648b4a46e39e7fe1544c4">
+      <documentation>Задание выдано.</documentation>
+    </element>
+    <element xsi:type="archimate:TriggeringRelationship" id="id-426f3a9a8c5a453ba2ba9701ac591649" source="id-c2da4cb6b54648b4a46e39e7fe1544c4" target="id-a65b18f18a8e49ee9dbecca05210c2ea">
+      <documentation>Параметры в норме.</documentation>
+    </element>
+    <element xsi:type="archimate:TriggeringRelationship" id="id-3d64bd0c7beb4ebaa0e42d2517c7ca9f" source="id-a65b18f18a8e49ee9dbecca05210c2ea" target="id-c404554f8f82476f905dc1027494638a">
+      <documentation>Партия оформлена.</documentation>
+    </element>
+    <element xsi:type="archimate:FlowRelationship" id="id-27196f04b21f4d09ad4b0a79a04165a6" source="id-8ad07e763917400693113b592263553f" target="id-83978a020505443f9628664d5b63e886">
+      <documentation>План и производственное задание.</documentation>
+    </element>
+    <element xsi:type="archimate:FlowRelationship" id="id-f3ff2f2b09c04ed2a723371c7507a326" source="id-83978a020505443f9628664d5b63e886" target="id-f5a3a1ee1e8e4293b4f926f76f6979ea">
+      <documentation>Идентификатор партии и показания датчиков.</documentation>
+    </element>
+    <element xsi:type="archimate:FlowRelationship" id="id-6f09472f373944c998aaa516e62678a4" source="id-f5a3a1ee1e8e4293b4f926f76f6979ea" target="id-e5a2bca1344a4eb7a236017e81391199">
+      <documentation>Выпуск и показатели качества для отражения в ERP.</documentation>
+    </element>
+  </folder>
+  <folder name="Views" id="id-c09f9386bbaa4ccbbed62c3928bee67a" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="AS IS · Текущее состояние • A33" id="id-2eea4049ef8b4a60b424517badd57d9d">
+      <child xsi:type="archimate:Note" id="id-7d27e2cb1ad646fcaef5171301ac092f" font="1|Arial|14.0|1|GTK|1|" fontColor="#FFFFFF" lineColor="#173A49" fillColor="#173A49">
+        <bounds x="20" y="16" width="1360" height="50"/>
+        <content>A33    /    Глубокая переработка древесины      •      AS IS · Текущее состояние</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-7a94cfef3d734d0492dcb49569c2e5c4" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#EDF2F5" fillColor="#EDF2F5">
+        <bounds x="20" y="78" width="152" height="42"/>
+        <content>Слой модели</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-7b12e9fa1ee146b49f9b73f5b5f72b4e" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E8EFF3" fillColor="#E8EFF3">
+        <bounds x="196" y="78" width="272" height="42"/>
+        <content>01    Задание</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-167919d1decd44bba5f4913fa43f1044" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E8EFF3" fillColor="#E8EFF3">
+        <bounds x="500" y="78" width="272" height="42"/>
+        <content>02    Выпуск и контроль</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-d82108155c0648df85cfed564b8e6c0d" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E8EFF3" fillColor="#E8EFF3">
+        <bounds x="804" y="78" width="272" height="42"/>
+        <content>03    Передача партии</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-c36ef978656c45ab982592fd9c494178" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E8EFF3" fillColor="#E8EFF3">
+        <bounds x="1108" y="78" width="272" height="42"/>
+        <content>04    Отчётность</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-15ddc5496e294f21b968ac980df1dc15" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#FFF6DB" fillColor="#FFF6DB">
+        <bounds x="20" y="140" width="152" height="64"/>
+        <content>Получатель</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-12cb0886916641dcbfb5fd9741707e4c" targetConnections="id-f11cf87046ef40bf9031c2846195530f" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#9B7D3F" fillColor="#FFF6DB" archimateElement="id-068017c76b5d440da8ff81d29f627aec">
+        <bounds x="196" y="140" width="272" height="64"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-bd88bc0c327b4d55ba38a6f38891d117" targetConnections="id-1ca1c543835f4f038f00e78081ce4138" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#9B7D3F" fillColor="#FFF6DB" archimateElement="id-4acb4dd633b74e5a915f9c0255899071">
+        <bounds x="500" y="140" width="272" height="64"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-1c70b7044288417ea162449b77366ad3" targetConnections="id-7c9eb920a9784991b80878fcb45cc89e" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#9B7D3F" fillColor="#FFF6DB" archimateElement="id-7e2dc62ef99a41caa16157288c76bc78">
+        <bounds x="804" y="140" width="272" height="64"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-c2031847d016424e8cf71234284e6550" targetConnections="id-e603e5a6321d4352be8371e6e4e3f1ff" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#9B7D3F" fillColor="#FFF6DB" archimateElement="id-d1130c20dcde4183b20d99e09ce88da6">
+        <bounds x="1108" y="140" width="272" height="64"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-45fcd7b2c6a4493fbabfd861a5c7bc5e" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#FFF6DB" fillColor="#FFF6DB">
+        <bounds x="20" y="236" width="152" height="64"/>
+        <content>Бизнес-
+сервис</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-b88319b9fa1345908c5170d5f0b3dc34" targetConnections="id-a92828cb56ef4e6b9b51d24a08f49ff1" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#997022" fillColor="#FFE19A" archimateElement="id-2f1c43b5c88f4159b09d5f9eec7b4d20">
+        <bounds x="196" y="236" width="272" height="64"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-f11cf87046ef40bf9031c2846195530f" lineColor="#355367" source="id-b88319b9fa1345908c5170d5f0b3dc34" target="id-12cb0886916641dcbfb5fd9741707e4c" archimateRelationship="id-4cbacfc203344294b097b539fcde4b73"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-b6dc0bb16cfe4a59af7748d7d3e56fec" targetConnections="id-5e17b9241ddd4723b417f8685e02afe2" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#997022" fillColor="#FFE19A" archimateElement="id-70872c21cb9445febb2aa7b034a2ec0f">
+        <bounds x="500" y="236" width="272" height="64"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-1ca1c543835f4f038f00e78081ce4138" lineColor="#355367" source="id-b6dc0bb16cfe4a59af7748d7d3e56fec" target="id-bd88bc0c327b4d55ba38a6f38891d117" archimateRelationship="id-bfc4a787dffb450fa981ecbbf2a79a4c"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-e9e4b86fb862448fa38d8632f5397a5f" targetConnections="id-b933258e50b64db0ace6dfd8984c83c9" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#997022" fillColor="#FFE19A" archimateElement="id-fd39db0268434d4ca7f8ab9986e8f9cc">
+        <bounds x="804" y="236" width="272" height="64"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-7c9eb920a9784991b80878fcb45cc89e" lineColor="#355367" source="id-e9e4b86fb862448fa38d8632f5397a5f" target="id-1c70b7044288417ea162449b77366ad3" archimateRelationship="id-0b580041d2f84dce8be31690d81b00dd"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-ef0785764924454cad4be3e636e901c4" targetConnections="id-d99e171687944e48b8c0d437448f31e9" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#997022" fillColor="#FFE19A" archimateElement="id-46454509ce824dffa131bb032ffdc21b">
+        <bounds x="1108" y="236" width="272" height="64"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-e603e5a6321d4352be8371e6e4e3f1ff" lineColor="#355367" source="id-ef0785764924454cad4be3e636e901c4" target="id-c2031847d016424e8cf71234284e6550" archimateRelationship="id-fa3a0400446e431fa7abc6e0671200cb"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-5cd2d5f8d8ab412daa24159185ab5ff7" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#FFF6DB" fillColor="#FFF6DB">
+        <bounds x="20" y="332" width="152" height="92"/>
+        <content>Процесс
+цеха</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-ce7b387697894072ab7a1a668238a92b" targetConnections="id-10a7a34b7e4b43e6b11033c5af6db5f3" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#A58037" fillColor="#FFF0C3" archimateElement="id-cb6e4cc710ed42f8a84d022038eb8e6a">
+        <bounds x="196" y="332" width="272" height="92"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-4700b1a8ae604d13aa4b191959315d9f" lineColor="#355367" source="id-ce7b387697894072ab7a1a668238a92b" target="id-5d82696e28e146ae88f84af879ec2f3b" archimateRelationship="id-81d87167df464207a303a3b06ec3e3f1"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-a92828cb56ef4e6b9b51d24a08f49ff1" lineColor="#355367" source="id-ce7b387697894072ab7a1a668238a92b" target="id-b88319b9fa1345908c5170d5f0b3dc34" archimateRelationship="id-3700be59afaf4bb980a1150b193dff1c"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-5d82696e28e146ae88f84af879ec2f3b" targetConnections="id-5ca352cb68b9480c918fd851d10fe4d3 id-4700b1a8ae604d13aa4b191959315d9f" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#A58037" fillColor="#FFF0C3" archimateElement="id-ea2e0a21c3f644b782dbb6668f8419d4">
+        <bounds x="500" y="332" width="272" height="92"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-a88c77328d1b4c88b3761f3e7c843ae5" lineColor="#355367" source="id-5d82696e28e146ae88f84af879ec2f3b" target="id-cd94b7970b9745a3b3fd776f21be741e" archimateRelationship="id-d93d2a39ab3b4634995beda81ad757e9"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-5e17b9241ddd4723b417f8685e02afe2" lineColor="#355367" source="id-5d82696e28e146ae88f84af879ec2f3b" target="id-b6dc0bb16cfe4a59af7748d7d3e56fec" archimateRelationship="id-ed3b118dbae8421089c281dfda3ecc2c"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-cd94b7970b9745a3b3fd776f21be741e" targetConnections="id-c3677193645943aab427d87f20be535a id-a88c77328d1b4c88b3761f3e7c843ae5" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#A58037" fillColor="#FFF0C3" archimateElement="id-bc570ae92b68402991ea5649c0550f59">
+        <bounds x="804" y="332" width="272" height="92"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-fc507bcc987a4f46b3d9bfb24f79af51" lineColor="#355367" source="id-cd94b7970b9745a3b3fd776f21be741e" target="id-d8e6839dc8944b208537ab36a5062e4c" archimateRelationship="id-7d3fbf26561e4e50b4d2471b3903ca98"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-b933258e50b64db0ace6dfd8984c83c9" lineColor="#355367" source="id-cd94b7970b9745a3b3fd776f21be741e" target="id-e9e4b86fb862448fa38d8632f5397a5f" archimateRelationship="id-1448c374bca14ea997c8f8a5a164c8e5"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-d8e6839dc8944b208537ab36a5062e4c" targetConnections="id-f7d7407e9dcc497d9e9960153554f23a id-fc507bcc987a4f46b3d9bfb24f79af51" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#A58037" fillColor="#FFF0C3" archimateElement="id-64782698f1a143359700409eb02977dc">
+        <bounds x="1108" y="332" width="272" height="92"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-d99e171687944e48b8c0d437448f31e9" lineColor="#355367" source="id-d8e6839dc8944b208537ab36a5062e4c" target="id-ef0785764924454cad4be3e636e901c4" archimateRelationship="id-d7cf84f5a23546a8933ff5e3fa3c5a73"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-46beb20bfc0b47e9b08511a50a6c7485" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#DFF4FC" fillColor="#DFF4FC">
+        <bounds x="20" y="456" width="152" height="66"/>
+        <content>Сервис
+приложения</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-fbb12d5937dc4593814b5530a1572c82" targetConnections="id-17d0113832c4404daf1203359b1e79ae" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337B91" fillColor="#BDE9F7" archimateElement="id-755e5042a19a4bd882f8108c8429acb5">
+        <bounds x="196" y="456" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-10a7a34b7e4b43e6b11033c5af6db5f3" lineColor="#355367" source="id-fbb12d5937dc4593814b5530a1572c82" target="id-ce7b387697894072ab7a1a668238a92b" archimateRelationship="id-0e0b4a9a9c3a4cb68da182d143bf30e0"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-58743462bc6f4673b24fad3a340effca" targetConnections="id-3c8e11fa249e4435aa7de412fd2bb177" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337B91" fillColor="#BDE9F7" archimateElement="id-c64b2242bedd4cdb9a841ca20c487d1b">
+        <bounds x="500" y="456" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-5ca352cb68b9480c918fd851d10fe4d3" lineColor="#355367" source="id-58743462bc6f4673b24fad3a340effca" target="id-5d82696e28e146ae88f84af879ec2f3b" archimateRelationship="id-4d5922afa479444da9b2909e3b537bef"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-086eb054b40540f18bada1dd3b8156fc" targetConnections="id-f9384db577fd4dc286568f97036163e7" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337B91" fillColor="#BDE9F7" archimateElement="id-267c6c6e00ba489e8a7c817c12962419">
+        <bounds x="804" y="456" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-c3677193645943aab427d87f20be535a" lineColor="#355367" source="id-086eb054b40540f18bada1dd3b8156fc" target="id-cd94b7970b9745a3b3fd776f21be741e" archimateRelationship="id-e0bc427dec2c410e8a9087200b69aa51"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-7badb565c9424c0a9aa22b722fd76ab8" targetConnections="id-09d8d0b8e2d4406796942896e7bee59d" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337B91" fillColor="#BDE9F7" archimateElement="id-baffa367c32e4a408d82492c6a1f87b9">
+        <bounds x="1108" y="456" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-f7d7407e9dcc497d9e9960153554f23a" lineColor="#355367" source="id-7badb565c9424c0a9aa22b722fd76ab8" target="id-d8e6839dc8944b208537ab36a5062e4c" archimateRelationship="id-bcf0d9b800d546b9865e4fe7bfca72cb"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-595638fb1a764b8e8cb4a524f7d53825" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#DFF4FC" fillColor="#DFF4FC">
+        <bounds x="20" y="554" width="152" height="66"/>
+        <content>Компонент
+приложения</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-d69919de868e46c18833822413eca065" targetConnections="id-4054cc7045684c6c89f00da67ade6d6f" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#3D839C" fillColor="#DFf4FC" archimateElement="id-94cae5bc995c47d392105f51d1cb9d57">
+        <bounds x="196" y="554" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-17d0113832c4404daf1203359b1e79ae" lineColor="#355367" source="id-d69919de868e46c18833822413eca065" target="id-fbb12d5937dc4593814b5530a1572c82" archimateRelationship="id-e745253a813a41f6ab05fd6390ee4593"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-5231199550494124bf97a0c18424ca4b" targetConnections="id-c38ff77b9ecd42898ca35bc86a5f4d5e" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#3D839C" fillColor="#DFf4FC" archimateElement="id-6c8c03ffcb3c4c3a9680af9ace7484c3">
+        <bounds x="500" y="554" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-3c8e11fa249e4435aa7de412fd2bb177" lineColor="#355367" source="id-5231199550494124bf97a0c18424ca4b" target="id-58743462bc6f4673b24fad3a340effca" archimateRelationship="id-ae2dffdfca7e4bee9be8ffb7b0c75b59"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-29cd77b6c359426a85e8880becc64a62" targetConnections="id-b0aed9e78bf84eaabbe10441774be1ca" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#3D839C" fillColor="#DFf4FC" archimateElement="id-49c653f84c8345a3b17b5cd46edda2e2">
+        <bounds x="804" y="554" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-f9384db577fd4dc286568f97036163e7" lineColor="#355367" source="id-29cd77b6c359426a85e8880becc64a62" target="id-086eb054b40540f18bada1dd3b8156fc" archimateRelationship="id-948ee3ce09ba49fda5a477c33b615a23"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-ac4a76766712497db1bf2f0be6d2588d" targetConnections="id-aacbb2dfab3c4c2a82dbd1f6cefffb75" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#3D839C" fillColor="#DFf4FC" archimateElement="id-cb55284e965d4cda88aabcf7f3647c26">
+        <bounds x="1108" y="554" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-09d8d0b8e2d4406796942896e7bee59d" lineColor="#355367" source="id-ac4a76766712497db1bf2f0be6d2588d" target="id-7badb565c9424c0a9aa22b722fd76ab8" archimateRelationship="id-1aaca8fd2bc7460db029f8255ee67fd7"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-a298cd98bbe243b099810c0b60e7c2b4" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E0F5E9" fillColor="#E0F5E9">
+        <bounds x="20" y="652" width="152" height="66"/>
+        <content>Технологический
+сервис</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-b392f7a8780e40538395dfaf95401d06" targetConnections="id-9e1aa178fcd04c16a054d15eab119b4a" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337961" fillColor="#C5EBD7" archimateElement="id-ed946566fc8f4a379772d3db715c339b">
+        <bounds x="196" y="652" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-4054cc7045684c6c89f00da67ade6d6f" lineColor="#355367" source="id-b392f7a8780e40538395dfaf95401d06" target="id-d69919de868e46c18833822413eca065" archimateRelationship="id-f20b86f43f354d64a0a41ba0d91dec24"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-899b60ebd54a4cf2a4ffe6a787f2bf0a" targetConnections="id-3d8b28d6a36f462d8ea8cf0d64b2586d" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337961" fillColor="#C5EBD7" archimateElement="id-f50ca76b869445d9b0ca5e203bf41458">
+        <bounds x="500" y="652" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-c38ff77b9ecd42898ca35bc86a5f4d5e" lineColor="#355367" source="id-899b60ebd54a4cf2a4ffe6a787f2bf0a" target="id-5231199550494124bf97a0c18424ca4b" archimateRelationship="id-821ba94b7c96479eb7c20f0125ec16e5"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-9e8ad882b53c4821bebdb107c4d57904" targetConnections="id-a72e116b52f746fb822cfaec3d94cf17" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337961" fillColor="#C5EBD7" archimateElement="id-ad2df3a2af674eed90f1cf9d756b94d6">
+        <bounds x="804" y="652" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-b0aed9e78bf84eaabbe10441774be1ca" lineColor="#355367" source="id-9e8ad882b53c4821bebdb107c4d57904" target="id-29cd77b6c359426a85e8880becc64a62" archimateRelationship="id-930722a899934316bc409608e4ce7edc"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-efb2ad41b6764b9dada17e73b926ea1f" targetConnections="id-33bb672ecbda40b7bf15b3fe9a69a174" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337961" fillColor="#C5EBD7" archimateElement="id-3a2824c7ee3f4470ac4b5b333406241a">
+        <bounds x="1108" y="652" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-aacbb2dfab3c4c2a82dbd1f6cefffb75" lineColor="#355367" source="id-efb2ad41b6764b9dada17e73b926ea1f" target="id-ac4a76766712497db1bf2f0be6d2588d" archimateRelationship="id-5608857f08c2440c98de85d9b2148b71"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-63d6dae834704c6183f5ab000d4025b5" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E0F5E9" fillColor="#E0F5E9">
+        <bounds x="20" y="750" width="152" height="66"/>
+        <content>Узел или
+устройство</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-ce1c2ca5ed4a405aa2de360a12b90f38" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#4A856F" fillColor="#E0F5E9" archimateElement="id-be243af64aaf4704bea18e7d2be8bbb8">
+        <bounds x="196" y="750" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-9e1aa178fcd04c16a054d15eab119b4a" lineColor="#355367" source="id-ce1c2ca5ed4a405aa2de360a12b90f38" target="id-b392f7a8780e40538395dfaf95401d06" archimateRelationship="id-31fbf05193484b5dbe838ca08f8cf02e"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-7ae5e9919b724072a4f15cc3a0ccc1c3" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#4A856F" fillColor="#E0F5E9" archimateElement="id-cae6f53042854576bedf409d667b7e77">
+        <bounds x="500" y="750" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-3d8b28d6a36f462d8ea8cf0d64b2586d" lineColor="#355367" source="id-7ae5e9919b724072a4f15cc3a0ccc1c3" target="id-899b60ebd54a4cf2a4ffe6a787f2bf0a" archimateRelationship="id-0ac547e9e87945b4b7067b80c17db936"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-53b0ae41795440cab6abc5e7d0edf4f9" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#4A856F" fillColor="#E0F5E9" archimateElement="id-16ef6667cb0b43e6a83523b774c96257">
+        <bounds x="804" y="750" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-a72e116b52f746fb822cfaec3d94cf17" lineColor="#355367" source="id-53b0ae41795440cab6abc5e7d0edf4f9" target="id-9e8ad882b53c4821bebdb107c4d57904" archimateRelationship="id-ff8687d6b3124ee497c95f99a78ebdc5"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-d7d6097201284987b3b3df69cabf3556" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#4A856F" fillColor="#E0F5E9" archimateElement="id-080717c572a24432b9470d70f24aa34e">
+        <bounds x="1108" y="750" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-33bb672ecbda40b7bf15b3fe9a69a174" lineColor="#355367" source="id-d7d6097201284987b3b3df69cabf3556" target="id-efb2ad41b6764b9dada17e73b926ea1f" archimateRelationship="id-013c48951d19468a93bddd51d7e76298"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-3177ca08025f4c809174775c97b56c6c" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#EFF3F6" fillColor="#EFF3F6">
+        <bounds x="20" y="842" width="152" height="112"/>
+        <content>Ограничения</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-93cbf7a5433944bcb993d9e7f820915c" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#F1F5F7" fillColor="#F1F5F7">
+        <bounds x="196" y="842" width="272" height="112"/>
+        <content>Технолог ждёт от A32 и пиломатериалы, и щепу. Без щепы нельзя запустить даже линию фанеры.</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-dc672d55856c4c318263b675192bd55c" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#F1F5F7" fillColor="#F1F5F7">
+        <bounds x="500" y="842" width="272" height="112"/>
+        <content>При браке мастер выбирает способ доработки (A33.8). Партия возвращается на общую наладку (A33.2).</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-a91244ff78ce4115a32085410afd02db" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#F1F5F7" fillColor="#F1F5F7">
+        <bounds x="804" y="842" width="272" height="112"/>
+        <content>После проверки в цехе (A33.6) служба A34 повторяет контроль. Паспорт партии отсутствует.</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-554fc7323cc24f6cb2c3799049d2d1dc" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#F1F5F7" fillColor="#F1F5F7">
+        <bounds x="1108" y="842" width="272" height="112"/>
+        <content>Сотрудники собирают сведения вручную после упаковки. A34 и A1 получают данные с задержкой.</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-c7e54dfa6dde464c8be3c0f62b6e424f" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#E5F0F1" fillColor="#E5F0F1">
+        <bounds x="20" y="970" width="1360" height="55"/>
+        <content>Допущение модели. Локальные программы и рабочие места показаны условно. В задании 5 зафиксированы ручной учёт и отсутствие связи с ERP на этапе выдачи задания.</content>
+      </child>
+      <documentation>В каждой колонке связи читаются снизу вверх. Узел реализует технологический сервис для приложения. Компонент реализует прикладной сервис для процесса. Процесс реализует бизнес-сервис для получателя. Горизонтальные связи показывают основной ход работ.
+Технолог ждёт от A32 и пиломатериалы, и щепу. Без щепы нельзя запустить даже линию фанеры.
+При браке мастер выбирает способ доработки (A33.8). Партия возвращается на общую наладку (A33.2).
+После проверки в цехе (A33.6) служба A34 повторяет контроль. Паспорт партии отсутствует.
+Сотрудники собирают сведения вручную после упаковки. A34 и A1 получают данные с задержкой.</documentation>
+    </element>
+    <element xsi:type="archimate:ArchimateDiagramModel" name="TO BE · Целевое состояние • A33" id="id-8ce0091d63b649b8b02f02b03d7b52ee">
+      <child xsi:type="archimate:Note" id="id-b472b893dda143b0bb73a2c34f4de299" font="1|Arial|14.0|1|GTK|1|" fontColor="#FFFFFF" lineColor="#173A49" fillColor="#173A49">
+        <bounds x="20" y="16" width="1360" height="50"/>
+        <content>A33    /    Глубокая переработка древесины      •      TO BE · Целевое состояние</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-9e17ecec36b3466793f6501b70d0ebb3" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#EDF2F5" fillColor="#EDF2F5">
+        <bounds x="20" y="78" width="152" height="42"/>
+        <content>Слой модели</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-079d63cea32540a2b13cc95f04197dc1" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E8EFF3" fillColor="#E8EFF3">
+        <bounds x="196" y="78" width="272" height="42"/>
+        <content>01    Задание</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-04d40ffc8f8946dbbc8e0525873dc558" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E8EFF3" fillColor="#E8EFF3">
+        <bounds x="500" y="78" width="272" height="42"/>
+        <content>02    Выпуск и контроль</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-fc58cfba03404dc39f379f8a10f392a8" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E8EFF3" fillColor="#E8EFF3">
+        <bounds x="804" y="78" width="272" height="42"/>
+        <content>03    Передача партии</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-573d861cb88f41b6a85f773d3e6eb0fc" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E8EFF3" fillColor="#E8EFF3">
+        <bounds x="1108" y="78" width="272" height="42"/>
+        <content>04    Отчётность</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-ece579880ed547a1a39a51fbdabfd066" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#FFF6DB" fillColor="#FFF6DB">
+        <bounds x="20" y="140" width="152" height="64"/>
+        <content>Получатель</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-a8e84c907be84a508feb9ba6d26f7342" targetConnections="id-f8eb9dabb0fb4fcfa5c7bef4573cd018" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#9B7D3F" fillColor="#FFF6DB" archimateElement="id-068017c76b5d440da8ff81d29f627aec">
+        <bounds x="196" y="140" width="272" height="64"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-0328bfe9860c4869b0b19d1c53edfef5" targetConnections="id-2f87dd52584d4577909ab7bf2847dc6c" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#9B7D3F" fillColor="#FFF6DB" archimateElement="id-4acb4dd633b74e5a915f9c0255899071">
+        <bounds x="500" y="140" width="272" height="64"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-e188deb32d284ed7bffffb341d03b81f" targetConnections="id-5d9d3b3166134b759cec0808eb93e9b3" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#9B7D3F" fillColor="#FFF6DB" archimateElement="id-a299c0bf021a448c8a90bce744cbade4">
+        <bounds x="804" y="140" width="272" height="64"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-e0b90b08755d4751a80a5b0bcdf1b60a" targetConnections="id-ad7604ee095b4cd5a7eb5ba88353788e" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#9B7D3F" fillColor="#FFF6DB" archimateElement="id-d1130c20dcde4183b20d99e09ce88da6">
+        <bounds x="1108" y="140" width="272" height="64"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-b4dfa54914fd4afbba213fc88a2754cb" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#FFF6DB" fillColor="#FFF6DB">
+        <bounds x="20" y="236" width="152" height="64"/>
+        <content>Бизнес-
+сервис</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-9c2aca27100546b6a5f807a205b7901c" targetConnections="id-70302b60a4c64785947d934e24bc4810" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#997022" fillColor="#FFE19A" archimateElement="id-2f1c43b5c88f4159b09d5f9eec7b4d20">
+        <bounds x="196" y="236" width="272" height="64"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-f8eb9dabb0fb4fcfa5c7bef4573cd018" lineColor="#355367" source="id-9c2aca27100546b6a5f807a205b7901c" target="id-a8e84c907be84a508feb9ba6d26f7342" archimateRelationship="id-4cbacfc203344294b097b539fcde4b73"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-2fd405ceb27b44ad8ae969be678f74de" targetConnections="id-01238315c53f4c21a9d1ad48846d0c97" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#997022" fillColor="#FFE19A" archimateElement="id-a1f4ec233b534a169e3d71ac61020350">
+        <bounds x="500" y="236" width="272" height="64"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-2f87dd52584d4577909ab7bf2847dc6c" lineColor="#355367" source="id-2fd405ceb27b44ad8ae969be678f74de" target="id-0328bfe9860c4869b0b19d1c53edfef5" archimateRelationship="id-40d6ead3a5064355bf23ab5d3153586e"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-e069950d03744bbdb0cbedfb410bf550" targetConnections="id-07b1e785714d4c9aab0a9e9bd82ee5da" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#997022" fillColor="#FFE19A" archimateElement="id-213b1b99713848a1965d1246dbb6c4e3">
+        <bounds x="804" y="236" width="272" height="64"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-5d9d3b3166134b759cec0808eb93e9b3" lineColor="#355367" source="id-e069950d03744bbdb0cbedfb410bf550" target="id-e188deb32d284ed7bffffb341d03b81f" archimateRelationship="id-962e87e752404c91bc349a9f0ae5d61e"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-0bcd93ffdac7480c9a437e59a557afca" targetConnections="id-8b622728d1f14b0eb15aadef9adf7ed3" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#997022" fillColor="#FFE19A" archimateElement="id-172363c7bbd84ebbadba21153c051e07">
+        <bounds x="1108" y="236" width="272" height="64"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-ad7604ee095b4cd5a7eb5ba88353788e" lineColor="#355367" source="id-0bcd93ffdac7480c9a437e59a557afca" target="id-e0b90b08755d4751a80a5b0bcdf1b60a" archimateRelationship="id-7f1acb3d4b8e4126b8d06a3b26c20b03"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-16cc331d902144a7a402a1b7199a3720" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#FFF6DB" fillColor="#FFF6DB">
+        <bounds x="20" y="332" width="152" height="92"/>
+        <content>Процесс
+цеха</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-40813a8de1344c9f9d7ed2d81301e58f" targetConnections="id-202f3b0977544a2fb997cc16d36d99d5" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#A58037" fillColor="#FFF0C3" archimateElement="id-6158086aa8204fdb9967e5eb1f39646d">
+        <bounds x="196" y="332" width="272" height="92"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-9cda8c967e6b4bcb8e3b2c677b7f4a31" lineColor="#355367" source="id-40813a8de1344c9f9d7ed2d81301e58f" target="id-41dbddc03e20467193ab3becd9ec69c6" archimateRelationship="id-8bb1adb3824a436baa1256680656cd9f"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-70302b60a4c64785947d934e24bc4810" lineColor="#355367" source="id-40813a8de1344c9f9d7ed2d81301e58f" target="id-9c2aca27100546b6a5f807a205b7901c" archimateRelationship="id-1eb0dcb8a57549cdb65b362187a6e129"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-41dbddc03e20467193ab3becd9ec69c6" targetConnections="id-edf73f63134d4441bbc9f296e95941c4 id-9cda8c967e6b4bcb8e3b2c677b7f4a31" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#A58037" fillColor="#FFF0C3" archimateElement="id-c2da4cb6b54648b4a46e39e7fe1544c4">
+        <bounds x="500" y="332" width="272" height="92"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-10166c4507834656b7a3c8febc0c498c" lineColor="#355367" source="id-41dbddc03e20467193ab3becd9ec69c6" target="id-ad373ce513a541559591de03cf8801e5" archimateRelationship="id-426f3a9a8c5a453ba2ba9701ac591649"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-01238315c53f4c21a9d1ad48846d0c97" lineColor="#355367" source="id-41dbddc03e20467193ab3becd9ec69c6" target="id-2fd405ceb27b44ad8ae969be678f74de" archimateRelationship="id-523b601a1ba349419e211e3ec48879a5"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-ad373ce513a541559591de03cf8801e5" targetConnections="id-75f32b3f50f64860a78f088e08dc93bd id-10166c4507834656b7a3c8febc0c498c" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#A58037" fillColor="#FFF0C3" archimateElement="id-a65b18f18a8e49ee9dbecca05210c2ea">
+        <bounds x="804" y="332" width="272" height="92"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-254efdc0ff5f460fba5513fcd49f3aaf" lineColor="#355367" source="id-ad373ce513a541559591de03cf8801e5" target="id-3dd4b8ec7e2d45e28e7d4c04be3229a9" archimateRelationship="id-3d64bd0c7beb4ebaa0e42d2517c7ca9f"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-07b1e785714d4c9aab0a9e9bd82ee5da" lineColor="#355367" source="id-ad373ce513a541559591de03cf8801e5" target="id-e069950d03744bbdb0cbedfb410bf550" archimateRelationship="id-f1f407985cef4d52b0c372c3ec216d64"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-3dd4b8ec7e2d45e28e7d4c04be3229a9" targetConnections="id-e49aff433ceb4845828c7b25faffc1a1 id-254efdc0ff5f460fba5513fcd49f3aaf" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#A58037" fillColor="#FFF0C3" archimateElement="id-c404554f8f82476f905dc1027494638a">
+        <bounds x="1108" y="332" width="272" height="92"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-8b622728d1f14b0eb15aadef9adf7ed3" lineColor="#355367" source="id-3dd4b8ec7e2d45e28e7d4c04be3229a9" target="id-0bcd93ffdac7480c9a437e59a557afca" archimateRelationship="id-382e737798d546d8ab57c50386cae572"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-1b5c6f18d3ca45eb8337df369ed76dcb" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#DFF4FC" fillColor="#DFF4FC">
+        <bounds x="20" y="456" width="152" height="66"/>
+        <content>Сервис
+приложения</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-c0b86d70cbf044ee834550b541baaeed" targetConnections="id-c6416b04f3a14facb26fc913da97462a" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337B91" fillColor="#BDE9F7" archimateElement="id-15209ee5b6424f0eac7ae2a348bcc46f">
+        <bounds x="196" y="456" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-202f3b0977544a2fb997cc16d36d99d5" lineColor="#355367" source="id-c0b86d70cbf044ee834550b541baaeed" target="id-40813a8de1344c9f9d7ed2d81301e58f" archimateRelationship="id-652cd8ef2a37489eabb37ac9e09a862c"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-c63eda41c4af49778ee07a888147cdb7" targetConnections="id-f8c7e99706924b57a6d5b39710b72f1f" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337B91" fillColor="#BDE9F7" archimateElement="id-d8bde1ccfad34545920375ac2a09bb1d">
+        <bounds x="500" y="456" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-edf73f63134d4441bbc9f296e95941c4" lineColor="#355367" source="id-c63eda41c4af49778ee07a888147cdb7" target="id-41dbddc03e20467193ab3becd9ec69c6" archimateRelationship="id-65d45130786d4a4d8a8aa04f3bbd88a7"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-c7264cdb4f444a9cbb34f72a4488090c" targetConnections="id-3f43e24e610a43888b1e5c74fc11bc9f" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337B91" fillColor="#BDE9F7" archimateElement="id-590e193f17784bffa359fb859f8ae8f7">
+        <bounds x="804" y="456" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-75f32b3f50f64860a78f088e08dc93bd" lineColor="#355367" source="id-c7264cdb4f444a9cbb34f72a4488090c" target="id-ad373ce513a541559591de03cf8801e5" archimateRelationship="id-85faa3adbc7a477e85b7e9541a56ea90"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-91d1fef4c18d4c34824b7dae250d254a" targetConnections="id-3a8e4d31bf69495fa4f9219ee5abd0f4" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337B91" fillColor="#BDE9F7" archimateElement="id-642c2ddce413422e873d06812ed4df5d">
+        <bounds x="1108" y="456" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-e49aff433ceb4845828c7b25faffc1a1" lineColor="#355367" source="id-91d1fef4c18d4c34824b7dae250d254a" target="id-3dd4b8ec7e2d45e28e7d4c04be3229a9" archimateRelationship="id-76a792dfd0684d02bd89c69e7dd1ec03"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-f9cee1b48870460ba1f69676d8667f12" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#DFF4FC" fillColor="#DFF4FC">
+        <bounds x="20" y="554" width="152" height="66"/>
+        <content>Компонент
+приложения</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-3b55a6f310a048dbaea581b1a53fbee9" targetConnections="id-89150e83111448af897e3254a31807f1" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#3D839C" fillColor="#DFf4FC" archimateElement="id-8ad07e763917400693113b592263553f">
+        <bounds x="196" y="554" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-af778e837e994c50a72759479285f5d8" lineColor="#355367" source="id-3b55a6f310a048dbaea581b1a53fbee9" target="id-af8b08c3a5b04b9fa8de5c3ac8f03793" archimateRelationship="id-27196f04b21f4d09ad4b0a79a04165a6"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-c6416b04f3a14facb26fc913da97462a" lineColor="#355367" source="id-3b55a6f310a048dbaea581b1a53fbee9" target="id-c0b86d70cbf044ee834550b541baaeed" archimateRelationship="id-77a6830b4bcd455dbc60da2eb56eff0a"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-af8b08c3a5b04b9fa8de5c3ac8f03793" targetConnections="id-70654ea3cb024dfb92bb310f1466478a id-af778e837e994c50a72759479285f5d8" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#3D839C" fillColor="#DFf4FC" archimateElement="id-83978a020505443f9628664d5b63e886">
+        <bounds x="500" y="554" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-cd0a3128ca7941809b485a2317e7ac7e" lineColor="#355367" source="id-af8b08c3a5b04b9fa8de5c3ac8f03793" target="id-dae964d244a04a1c818176b27d36d788" archimateRelationship="id-f3ff2f2b09c04ed2a723371c7507a326"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-f8c7e99706924b57a6d5b39710b72f1f" lineColor="#355367" source="id-af8b08c3a5b04b9fa8de5c3ac8f03793" target="id-c63eda41c4af49778ee07a888147cdb7" archimateRelationship="id-cc4f73e059a5434690d328e4c5bd7028"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-dae964d244a04a1c818176b27d36d788" targetConnections="id-a1dc7d5461ad4be78d6a899d79c6cafc id-cd0a3128ca7941809b485a2317e7ac7e" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#3D839C" fillColor="#DFf4FC" archimateElement="id-f5a3a1ee1e8e4293b4f926f76f6979ea">
+        <bounds x="804" y="554" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-9bdda3e88627481696b34cc41a06ad82" lineColor="#355367" source="id-dae964d244a04a1c818176b27d36d788" target="id-6bb68cb28275429aa2ad3db8bdbb7d1c" archimateRelationship="id-6f09472f373944c998aaa516e62678a4"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-3f43e24e610a43888b1e5c74fc11bc9f" lineColor="#355367" source="id-dae964d244a04a1c818176b27d36d788" target="id-c7264cdb4f444a9cbb34f72a4488090c" archimateRelationship="id-6bec45c653a74bcaa53ec20e5ad74bcf"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-6bb68cb28275429aa2ad3db8bdbb7d1c" targetConnections="id-232cb9eca88c44de9dcee1bb9bd2bf2b id-9bdda3e88627481696b34cc41a06ad82" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#3D839C" fillColor="#DFf4FC" archimateElement="id-e5a2bca1344a4eb7a236017e81391199">
+        <bounds x="1108" y="554" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-3a8e4d31bf69495fa4f9219ee5abd0f4" lineColor="#355367" source="id-6bb68cb28275429aa2ad3db8bdbb7d1c" target="id-91d1fef4c18d4c34824b7dae250d254a" archimateRelationship="id-bdc731d9f0ee4998b1112179cd8a4902"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-406831d0acd04b45beeb4167eaafa3d4" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E0F5E9" fillColor="#E0F5E9">
+        <bounds x="20" y="652" width="152" height="66"/>
+        <content>Технологический
+сервис</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-d3aeef9ddf4e4d43bc3e4283f7b59921" targetConnections="id-603476d44d424c40a4ca3932a2049878" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337961" fillColor="#C5EBD7" archimateElement="id-c57228656e4e447b815be1c6a732e3b9">
+        <bounds x="196" y="652" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-89150e83111448af897e3254a31807f1" lineColor="#355367" source="id-d3aeef9ddf4e4d43bc3e4283f7b59921" target="id-3b55a6f310a048dbaea581b1a53fbee9" archimateRelationship="id-dd7f6bd34c1442e09b9ffe1680463724"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-8dfb4234abc547a39fda5394fc220eda" targetConnections="id-843dd77489f54e2eb92465639f94c365" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337961" fillColor="#C5EBD7" archimateElement="id-b29376c5ba8c4ddb9d511a4242feb1d4">
+        <bounds x="500" y="652" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-70654ea3cb024dfb92bb310f1466478a" lineColor="#355367" source="id-8dfb4234abc547a39fda5394fc220eda" target="id-af8b08c3a5b04b9fa8de5c3ac8f03793" archimateRelationship="id-c288ceb4061444398b007d0c7b437d7f"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-fb133e90d7594be5b91aec9e19ecd5a0" targetConnections="id-4096996167d54ab18309ce20590e9a92" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337961" fillColor="#C5EBD7" archimateElement="id-214fe66df105446c93c57ddce548146e">
+        <bounds x="804" y="652" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-a1dc7d5461ad4be78d6a899d79c6cafc" lineColor="#355367" source="id-fb133e90d7594be5b91aec9e19ecd5a0" target="id-dae964d244a04a1c818176b27d36d788" archimateRelationship="id-3f5674d3d5714e588cf0803ad88b7805"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-8f08b54b06434a6faaa329f0712c8037" targetConnections="id-c3de17ca54914380a52255bdd545dbb1" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#337961" fillColor="#C5EBD7" archimateElement="id-53a64e4abb634d1bb95e93d2a8a53707">
+        <bounds x="1108" y="652" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-232cb9eca88c44de9dcee1bb9bd2bf2b" lineColor="#355367" source="id-8f08b54b06434a6faaa329f0712c8037" target="id-6bb68cb28275429aa2ad3db8bdbb7d1c" archimateRelationship="id-4ce4741f5457426293b18033b2dfc0c2"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-a6abf3b3ffe340f08ff0b4257fcd4528" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#E0F5E9" fillColor="#E0F5E9">
+        <bounds x="20" y="750" width="152" height="66"/>
+        <content>Узел или
+устройство</content>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-cc9feab6af604f7fa5e76e610379598d" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#4A856F" fillColor="#E0F5E9" archimateElement="id-808a0857b4e447ada49f0c31ca3255a2">
+        <bounds x="196" y="750" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-603476d44d424c40a4ca3932a2049878" lineColor="#355367" source="id-cc9feab6af604f7fa5e76e610379598d" target="id-d3aeef9ddf4e4d43bc3e4283f7b59921" archimateRelationship="id-d5ff365486394500910499662259f5df"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-75600e7381f44ed3803ae8aff0d0174d" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#4A856F" fillColor="#E0F5E9" archimateElement="id-2e7f262016ed4c00b6e010196d9d2a92">
+        <bounds x="500" y="750" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-843dd77489f54e2eb92465639f94c365" lineColor="#355367" source="id-75600e7381f44ed3803ae8aff0d0174d" target="id-8dfb4234abc547a39fda5394fc220eda" archimateRelationship="id-8c1df86d82d74baf9b04047c6ea4e084"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-3916f341f78b4cbeaa6bb35011b75655" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#4A856F" fillColor="#E0F5E9" archimateElement="id-28bff8eee3a14df7a6cb5c28ccae6b35">
+        <bounds x="804" y="750" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-4096996167d54ab18309ce20590e9a92" lineColor="#355367" source="id-3916f341f78b4cbeaa6bb35011b75655" target="id-fb133e90d7594be5b91aec9e19ecd5a0" archimateRelationship="id-562b69dee2a246e09e446d4c8702ad10"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-5c25d6df658f430eac2e9a6aaa0d59e1" font="1|Arial|10.0|0|GTK|1|" fontColor="#18374A" lineColor="#4A856F" fillColor="#E0F5E9" archimateElement="id-882157ea28b445b9b46fcca35f4a1ca1">
+        <bounds x="1108" y="750" width="272" height="66"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-c3de17ca54914380a52255bdd545dbb1" lineColor="#355367" source="id-5c25d6df658f430eac2e9a6aaa0d59e1" target="id-8f08b54b06434a6faaa329f0712c8037" archimateRelationship="id-62f71d52392d49899d9142f984b25705"/>
+      </child>
+      <child xsi:type="archimate:Note" id="id-6ce87a21b318480abfa3c4f020f17d92" font="1|Arial|10.0|1|GTK|1|" fontColor="#23394B" lineColor="#EFF3F6" fillColor="#EFF3F6">
+        <bounds x="20" y="842" width="152" height="112"/>
+        <content>Изменения</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-04484938ac7d4df68220d358808f16c5" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#F1F5F7" fillColor="#F1F5F7">
+        <bounds x="196" y="842" width="272" height="112"/>
+        <content>ERP передаёт задание в MES. Наладка и подача сырья идут параллельно. Щепу подают по потребности.</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-98ef6f4e55c949d4af48ebe3cf3945f7" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#F1F5F7" fillColor="#F1F5F7">
+        <bounds x="500" y="842" width="272" height="112"/>
+        <content>Оператор устраняет типовые отклонения (A33.5). Остальные случаи и возвраты A34 разбирает мастер (A33.6).</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-8771c5e7a80847519cd32d30e62bb4d9" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#F1F5F7" fillColor="#F1F5F7">
+        <bounds x="804" y="842" width="272" height="112"/>
+        <content>ERP печатает этикетку. MES связывает замеры с партией. A34 получает паспорт и проверяет партию выборочно.</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-c2fd27ce43804284ad10b8955857d2be" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#F1F5F7" fillColor="#F1F5F7">
+        <bounds x="1108" y="842" width="272" height="112"/>
+        <content>MES передаёт результаты в ERP. Технолог анализирует отклонения после каждой партии и обновляет техкарты (A33.9).</content>
+      </child>
+      <child xsi:type="archimate:Note" id="id-ed5da8407dc34e68b40234f606ea0d6c" font="1|Arial|10.0|0|GTK|1|" fontColor="#23394B" lineColor="#E5F0F1" fillColor="#E5F0F1">
+        <bounds x="20" y="970" width="1360" height="55"/>
+        <content>Цели на 2027 год по ССП холдинга     •     P2   Доля брака на контроле ≤ 2 % за неделю     •     P5   Общая эффективность оборудования (OEE) ≥ 80 % за месяц</content>
+      </child>
+      <documentation>В каждой колонке связи читаются снизу вверх. Узел реализует технологический сервис для приложения. Компонент реализует прикладной сервис для процесса. Процесс реализует бизнес-сервис для получателя. Горизонтальные связи показывают основной ход работ. Пунктирные стрелки между компонентами передают данные задания, замеров и выпуска.
+ERP передаёт задание в MES. Наладка и подача сырья идут параллельно. Щепу подают по потребности.
+Оператор устраняет типовые отклонения (A33.5). Остальные случаи и возвраты A34 разбирает мастер (A33.6).
+ERP печатает этикетку. MES связывает замеры с партией. A34 получает паспорт и проверяет партию выборочно.
+MES передаёт результаты в ERP. Технолог анализирует отклонения после каждой партии и обновляет техкарты (A33.9).</documentation>
+    </element>
+  </folder>
+  <property key="Автор" value="Шахватов"/>
+  <property key="Основание" value="Задание 5, листы обследования, AS IS, TO BE и ССП. Лекция 6, слайды 16 и 19."/>
+  <property key="Цели ССП на 2027 год" value="P2 — доля брака на контроле ≤ 2 % за неделю. P5 — общая эффективность оборудования (OEE) ≥ 80 % за месяц. Цели требуют проверки на пилоте."/>
+  <property key="Допущения" value="Локальные приложения и конфигурация оборудования условны. Марки и поставщики ПО не зафиксированы."/>
+  <purpose>Задание 6. Экспортный лесоперерабатывающий холдинг полного цикла. Процесс A33 получает пиломатериалы, щепу и отходы от A32. Цех выпускает фанеру, плиты MDF и ДСП, целлюлозу и бумагу. Продукцию передают на контроль A34, сведения о выпуске и качестве используют в A34 и A1. Владелец процесса — директор по производству. Обе схемы показывают один процесс до и после внедрения готовых ERP и MES.</purpose>
+</archimate:model>

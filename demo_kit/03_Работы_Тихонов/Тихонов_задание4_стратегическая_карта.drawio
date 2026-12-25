@@ -1,0 +1,499 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="-7OntP8gJoDaZO0bPp96">
+    <mxGraphModel dx="2054" dy="2310" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="u01geMER4l187HfxcixX-1" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" value="Обучение и разитие" vertex="1">
+          <mxGeometry height="200" width="1010" x="20" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-2" parent="u01geMER4l187HfxcixX-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Повышение квалификации сотрудников" vertex="1">
+          <mxGeometry height="50" width="135" x="270" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-4" parent="u01geMER4l187HfxcixX-1" style="rounded=0;whiteSpace=wrap;html=1;" value="% квалифицированных сотрудников" vertex="1">
+          <mxGeometry height="20" width="220" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-3" parent="u01geMER4l187HfxcixX-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Внедрение системы цифрового мониторинга" vertex="1">
+          <mxGeometry height="50" width="160" x="270" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-5" edge="1" parent="u01geMER4l187HfxcixX-1" source="u01geMER4l187HfxcixX-4" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="170" />
+            </Array>
+            <mxPoint x="250" y="180" as="sourcePoint" />
+            <mxPoint x="300" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-6" parent="u01geMER4l187HfxcixX-1" style="rounded=0;whiteSpace=wrap;html=1;" value="% достоверных данных" vertex="1">
+          <mxGeometry height="20" width="150" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-7" edge="1" parent="u01geMER4l187HfxcixX-1" source="u01geMER4l187HfxcixX-6" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="100" as="sourcePoint" />
+            <mxPoint x="240" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-8" edge="1" parent="u01geMER4l187HfxcixX-1" source="u01geMER4l187HfxcixX-2" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-3" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.327" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="100" />
+            </Array>
+            <mxPoint x="430" y="125" as="sourcePoint" />
+            <mxPoint x="490" y="75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-20" parent="u01geMER4l187HfxcixX-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Внедрение новых способов сварки" vertex="1">
+          <mxGeometry height="50" width="120" x="540" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-23" edge="1" parent="u01geMER4l187HfxcixX-1" source="u01geMER4l187HfxcixX-2" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-20" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4471" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="140" />
+              <mxPoint x="570" y="130" />
+            </Array>
+            <mxPoint x="420" y="140" as="sourcePoint" />
+            <mxPoint x="470" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-17" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" value="Внутренние Бизнес-Процессы" vertex="1">
+          <mxGeometry height="390" width="1010" x="20" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-18" parent="u01geMER4l187HfxcixX-17" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Повышение качества сборки" vertex="1">
+          <mxGeometry height="40" width="150" x="350" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-19" parent="u01geMER4l187HfxcixX-17" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Мониторинг новых поставщиков" vertex="1">
+          <mxGeometry height="40" width="150" x="200" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-25" parent="u01geMER4l187HfxcixX-17" style="rounded=0;whiteSpace=wrap;html=1;" value="Кол-во поставщиков" vertex="1">
+          <mxGeometry height="20" width="120" x="30" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-26" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-25" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="140" as="sourcePoint" />
+            <mxPoint x="220" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-27" parent="u01geMER4l187HfxcixX-17" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Сокращение сроков поставок сырья" vertex="1">
+          <mxGeometry height="50" width="135" x="240" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-28" parent="u01geMER4l187HfxcixX-17" style="rounded=0;whiteSpace=wrap;html=1;" value="Кол-во дней задержек поставок" vertex="1">
+          <mxGeometry height="20" width="185" x="30" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-29" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-28" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-27" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="120" as="sourcePoint" />
+            <mxPoint x="280" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-30" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-19" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-27" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2178" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="315" />
+              <mxPoint x="300" y="320" />
+            </Array>
+            <mxPoint x="354" y="335" as="sourcePoint" />
+            <mxPoint x="404" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-31" parent="u01geMER4l187HfxcixX-17" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Адаптация документации из головной фирмы" vertex="1">
+          <mxGeometry height="70" width="120" x="740" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-33" parent="u01geMER4l187HfxcixX-17" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Усиление контроля качества сырья" vertex="1">
+          <mxGeometry height="50" width="120" x="247.5" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-34" parent="u01geMER4l187HfxcixX-17" style="rounded=0;whiteSpace=wrap;html=1;" value="% сырья в утиле" vertex="1">
+          <mxGeometry height="20" width="120" x="30" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-36" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-34" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="200" as="sourcePoint" />
+            <mxPoint x="240" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-37" parent="u01geMER4l187HfxcixX-17" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Уменьшение простоев оборудования" vertex="1">
+          <mxGeometry height="50" width="170" x="610" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-39" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-37" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-38" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="360" as="sourcePoint" />
+            <mxPoint x="770" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-40" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-27" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-33" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1191" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="230" />
+            </Array>
+            <mxPoint x="344" y="245" as="sourcePoint" />
+            <mxPoint x="394" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-41" edge="1" parent="u01geMER4l187HfxcixX-17" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-18" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2677" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="140" />
+            </Array>
+            <mxPoint x="310" y="160" as="sourcePoint" />
+            <mxPoint x="350" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-43" parent="u01geMER4l187HfxcixX-17" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Контроль минимальных запасов на складах" vertex="1">
+          <mxGeometry height="50" width="150" x="550" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-45" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-43" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="700" y="185" as="sourcePoint" />
+            <mxPoint x="750" y="135" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-46" parent="u01geMER4l187HfxcixX-17" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Закупка качественной краски" vertex="1">
+          <mxGeometry height="50" width="135" x="175" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-48" parent="u01geMER4l187HfxcixX-17" style="rounded=0;whiteSpace=wrap;html=1;" value="Кол-во перекрашиваний" vertex="1">
+          <mxGeometry height="20" width="150" x="30" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-50" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-48" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-46" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="160" as="sourcePoint" />
+            <mxPoint x="250" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-21" parent="u01geMER4l187HfxcixX-17" style="rounded=0;whiteSpace=wrap;html=1;" value="% брака сварки" vertex="1">
+          <mxGeometry height="20" width="120" x="880" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-38" parent="u01geMER4l187HfxcixX-17" style="rounded=0;whiteSpace=wrap;html=1;" value="Часы простоя" vertex="1">
+          <mxGeometry height="20" width="120" x="880" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-44" parent="u01geMER4l187HfxcixX-17" style="rounded=0;whiteSpace=wrap;html=1;" value="Мин. Запасы сырья" vertex="1">
+          <mxGeometry height="20" width="120" x="880" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-32" parent="u01geMER4l187HfxcixX-17" style="rounded=0;whiteSpace=wrap;html=1;" value="Точность выполнения заказов" vertex="1">
+          <mxGeometry height="20" width="170" x="830" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-51" edge="1" parent="u01geMER4l187HfxcixX-17" source="u01geMER4l187HfxcixX-31" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="55" as="sourcePoint" />
+            <mxPoint x="890" y="5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-22" edge="1" parent="1" source="u01geMER4l187HfxcixX-20" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-21" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="310" />
+            </Array>
+            <mxPoint x="710" y="350" as="sourcePoint" />
+            <mxPoint x="760" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-24" edge="1" parent="1" source="u01geMER4l187HfxcixX-20" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-18" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1654" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="245" />
+              <mxPoint x="560" y="195" />
+            </Array>
+            <mxPoint x="560" y="245" as="sourcePoint" />
+            <mxPoint x="610" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-42" edge="1" parent="1" source="u01geMER4l187HfxcixX-3" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-18" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4984" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="220" />
+            </Array>
+            <mxPoint x="395" y="270" as="sourcePoint" />
+            <mxPoint x="445" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-52" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" value="Клиенты" vertex="1">
+          <mxGeometry height="260" width="1010" x="20" y="-360" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-57" parent="u01geMER4l187HfxcixX-52" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Повышение качества обслуживания" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-56" parent="u01geMER4l187HfxcixX-52" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Увеличение клиентов гл. офиса" vertex="1">
+          <mxGeometry height="70" width="135" x="365" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-55" parent="u01geMER4l187HfxcixX-52" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Соблюдение сроков производсва" vertex="1">
+          <mxGeometry height="50" width="135" x="560" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-54" parent="u01geMER4l187HfxcixX-52" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Ускорение отклика на корректировки" vertex="1">
+          <mxGeometry height="50" width="135" x="695" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-53" parent="u01geMER4l187HfxcixX-52" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Уменьшение кол-во гарантийных случаев" vertex="1">
+          <mxGeometry height="60" width="135" x="215" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-61" edge="1" parent="u01geMER4l187HfxcixX-52" source="u01geMER4l187HfxcixX-53" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-56" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0164" as="geometry">
+            <Array as="points">
+              <mxPoint x="373" y="180" />
+              <mxPoint x="323" y="130" />
+            </Array>
+            <mxPoint x="323" y="180" as="sourcePoint" />
+            <mxPoint x="373" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-64" edge="1" parent="u01geMER4l187HfxcixX-52" source="u01geMER4l187HfxcixX-57" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-56" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1253" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="40" />
+            </Array>
+            <mxPoint x="280" y="100" as="sourcePoint" />
+            <mxPoint x="330" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-66" parent="u01geMER4l187HfxcixX-52" style="rounded=0;whiteSpace=wrap;html=1;" value="Кол-во гарантийных случаев" vertex="1">
+          <mxGeometry height="15" width="170" x="30" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-67" edge="1" parent="u01geMER4l187HfxcixX-52" source="u01geMER4l187HfxcixX-66" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-53" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="140" y="240" as="sourcePoint" />
+            <mxPoint x="190" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-68" parent="u01geMER4l187HfxcixX-52" style="rounded=0;whiteSpace=wrap;html=1;" value="Прирост клиентов гл офиса" vertex="1">
+          <mxGeometry height="15" width="170" x="830" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-69" edge="1" parent="u01geMER4l187HfxcixX-52" source="u01geMER4l187HfxcixX-56" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-68" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="800" y="110" as="sourcePoint" />
+            <mxPoint x="850" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-70" parent="u01geMER4l187HfxcixX-52" style="rounded=0;whiteSpace=wrap;html=1;" value="Скорость в днях на реализацию новых стандартов" vertex="1">
+          <mxGeometry height="60" width="120" x="855" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-71" edge="1" parent="u01geMER4l187HfxcixX-52" source="u01geMER4l187HfxcixX-54" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-70" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="130" as="sourcePoint" />
+            <mxPoint x="830" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-72" parent="u01geMER4l187HfxcixX-52" style="rounded=0;whiteSpace=wrap;html=1;" value="% соблюденных сроков" vertex="1">
+          <mxGeometry height="20" width="135" x="840" y="147.5" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-75" edge="1" parent="u01geMER4l187HfxcixX-52" source="u01geMER4l187HfxcixX-55" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-72" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="680" y="210" as="sourcePoint" />
+            <mxPoint x="730" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-76" parent="u01geMER4l187HfxcixX-52" style="rounded=0;whiteSpace=wrap;html=1;" value="% положительных отзывов" vertex="1">
+          <mxGeometry height="20" width="170" x="30" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-77" edge="1" parent="u01geMER4l187HfxcixX-52" source="u01geMER4l187HfxcixX-76" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-57" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="130" as="sourcePoint" />
+            <mxPoint x="290" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-86" parent="u01geMER4l187HfxcixX-52" style="rounded=0;whiteSpace=wrap;html=1;" value="Кол-во жалоб клиентов гл офиса" vertex="1">
+          <mxGeometry height="30" width="120" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-58" edge="1" parent="1" source="u01geMER4l187HfxcixX-31" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-55" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0454" as="geometry">
+            <Array as="points">
+              <mxPoint x="695" y="-70" />
+              <mxPoint x="645" y="-120" />
+            </Array>
+            <mxPoint x="645" y="-70" as="sourcePoint" />
+            <mxPoint x="695" y="-120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-59" edge="1" parent="1" source="u01geMER4l187HfxcixX-18" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-53" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2952" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="-80" />
+              <mxPoint x="270" y="-120" />
+            </Array>
+            <mxPoint x="400" y="-130" as="sourcePoint" />
+            <mxPoint x="450" y="-180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-60" edge="1" parent="1" source="u01geMER4l187HfxcixX-46" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-53" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0213" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="-70" />
+              <mxPoint x="200" y="-120" />
+            </Array>
+            <mxPoint x="200" y="-70" as="sourcePoint" />
+            <mxPoint x="250" y="-120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-63" edge="1" parent="1" source="u01geMER4l187HfxcixX-18" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-56" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1943" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="-110" />
+              <mxPoint x="420" y="-160" />
+            </Array>
+            <mxPoint x="420" y="-110" as="sourcePoint" />
+            <mxPoint x="470" y="-160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-65" edge="1" parent="1" source="u01geMER4l187HfxcixX-31" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-54" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2146" as="geometry">
+            <Array as="points">
+              <mxPoint x="732.5" y="-150" />
+            </Array>
+            <mxPoint x="682.5" y="-150" as="sourcePoint" />
+            <mxPoint x="732.5" y="-200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-78" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" value="Финансы" vertex="1">
+          <mxGeometry height="270" width="1010" x="20" y="-630" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-79" parent="u01geMER4l187HfxcixX-78" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Сокращение упущенной выгоды" vertex="1">
+          <mxGeometry height="50" width="135" x="650" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-81" parent="u01geMER4l187HfxcixX-78" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Повышение обьемов производства" vertex="1">
+          <mxGeometry height="60" width="135" x="440" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-82" parent="u01geMER4l187HfxcixX-78" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Увеличение кол-ва отчислений из гл офиса" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-83" parent="u01geMER4l187HfxcixX-78" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Увеличение денежных резервов" vertex="1">
+          <mxGeometry height="50" width="135" x="440" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-90" edge="1" parent="u01geMER4l187HfxcixX-78" source="u01geMER4l187HfxcixX-82" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-81" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.342" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="160" />
+              <mxPoint x="350" y="110" />
+            </Array>
+            <mxPoint x="350" y="160" as="sourcePoint" />
+            <mxPoint x="400" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-91" edge="1" parent="u01geMER4l187HfxcixX-78" source="u01geMER4l187HfxcixX-82" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-83" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2183" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="150" />
+            </Array>
+            <mxPoint x="440" y="220" as="sourcePoint" />
+            <mxPoint x="490" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-92" edge="1" parent="u01geMER4l187HfxcixX-78" source="u01geMER4l187HfxcixX-83" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-81" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0479" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="110" />
+            </Array>
+            <mxPoint x="590" y="120" as="sourcePoint" />
+            <mxPoint x="640" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-93" edge="1" parent="u01geMER4l187HfxcixX-78" source="u01geMER4l187HfxcixX-79" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-81" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4652" as="geometry">
+            <Array as="points">
+              <mxPoint x="742.5" y="150" />
+              <mxPoint x="692.5" y="100" />
+            </Array>
+            <mxPoint x="692.5" y="150" as="sourcePoint" />
+            <mxPoint x="742.5" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-96" parent="u01geMER4l187HfxcixX-78" style="rounded=0;whiteSpace=wrap;html=1;" value="Кол-во произведенных авто" vertex="1">
+          <mxGeometry height="30" width="150" x="850" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-97" edge="1" parent="u01geMER4l187HfxcixX-78" source="u01geMER4l187HfxcixX-81" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-96" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="692.5" y="65" as="sourcePoint" />
+            <mxPoint x="742.5" y="15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-98" parent="u01geMER4l187HfxcixX-78" style="rounded=0;whiteSpace=wrap;html=1;" value="% денежных резервов" vertex="1">
+          <mxGeometry height="30" width="120" x="865" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-99" edge="1" parent="u01geMER4l187HfxcixX-78" source="u01geMER4l187HfxcixX-83" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-98" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="760" y="155" as="sourcePoint" />
+            <mxPoint x="810" y="105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-100" parent="u01geMER4l187HfxcixX-78" style="rounded=0;whiteSpace=wrap;html=1;" value="Рубли упущенной выгоды" vertex="1">
+          <mxGeometry height="30" width="120" x="870" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-101" edge="1" parent="u01geMER4l187HfxcixX-78" source="u01geMER4l187HfxcixX-79" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-100" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="807" y="235" as="sourcePoint" />
+            <mxPoint x="857" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-102" parent="u01geMER4l187HfxcixX-78" style="rounded=0;whiteSpace=wrap;html=1;" value="Рубли полученные из гл офиса на производство" vertex="1">
+          <mxGeometry height="30" width="170" x="30" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-103" edge="1" parent="u01geMER4l187HfxcixX-78" source="u01geMER4l187HfxcixX-102" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-82" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="200" as="sourcePoint" />
+            <mxPoint x="280" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-84" edge="1" parent="1" source="u01geMER4l187HfxcixX-37" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-79" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2586" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="10" />
+              <mxPoint x="450" y="-200" />
+            </Array>
+            <mxPoint x="580" y="-40" as="sourcePoint" />
+            <mxPoint x="630" y="-90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-85" edge="1" parent="1" source="u01geMER4l187HfxcixX-43" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-83" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6191" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="-30" />
+              <mxPoint x="540" y="-140" />
+            </Array>
+            <mxPoint x="580" y="-40" as="sourcePoint" />
+            <mxPoint x="630" y="-90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-87" edge="1" parent="1" source="u01geMER4l187HfxcixX-18" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="u01geMER4l187HfxcixX-86" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="-30" as="sourcePoint" />
+            <mxPoint x="210" y="-80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-88" edge="1" parent="1" source="u01geMER4l187HfxcixX-56" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-82" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2031" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="-340" />
+            </Array>
+            <mxPoint x="440" y="-370" as="sourcePoint" />
+            <mxPoint x="490" y="-420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-89" edge="1" parent="1" source="u01geMER4l187HfxcixX-55" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-82" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0783" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="-380" />
+              <mxPoint x="510" y="-420" />
+            </Array>
+            <mxPoint x="550" y="-350" as="sourcePoint" />
+            <mxPoint x="600" y="-400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-94" edge="1" parent="1" source="u01geMER4l187HfxcixX-54" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.622;entryY=0.977;entryDx=0;entryDy=0;entryPerimeter=0;" target="u01geMER4l187HfxcixX-79" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3107" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="-290" />
+              <mxPoint x="780" y="-350" />
+            </Array>
+            <mxPoint x="720" y="-290" as="sourcePoint" />
+            <mxPoint x="760" y="-400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u01geMER4l187HfxcixX-95" edge="1" parent="1" source="u01geMER4l187HfxcixX-54" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="u01geMER4l187HfxcixX-82" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1764" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="-320" />
+              <mxPoint x="550" y="-340" />
+            </Array>
+            <mxPoint x="580" y="-320" as="sourcePoint" />
+            <mxPoint x="630" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

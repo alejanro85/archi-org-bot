@@ -1,0 +1,612 @@
+<mxfile host="app.diagrams.net" pages="5">
+  <diagram name="Схема БП верхнего уровня" id="page1">
+    <mxGraphModel dx="3648" dy="1215" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="line1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1060" y="290" as="sourcePoint" />
+            <mxPoint x="260" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="line2" edge="1" parent="1" source="lblmain" style="endArrow=none;dashed=1;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1060" y="510" as="sourcePoint" />
+            <mxPoint x="260" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lblup" parent="1" style="text;html=1;fontSize=12;fontStyle=2;align=left;" value="Процессы управления (может быть много)" vertex="1">
+          <mxGeometry height="40" width="180" x="-1110" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="lblsup" parent="1" style="text;html=1;fontSize=12;fontStyle=2;align=left;" value="Вспомогательные (обеспечивающие или поддерживающие) процессы" vertex="1">
+          <mxGeometry height="60" width="230" x="-1390" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="up" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Управление СПА-салоном (стратегия, качество, финансы)" vertex="1">
+          <mxGeometry height="80" width="400" x="-600" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="op1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ОП-1.&#xa;Приём и консультирование клиента" vertex="1">
+          <mxGeometry height="90" width="240" x="-980" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="op2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ОП-2.&#xa;Оказание спа-процедуры" vertex="1">
+          <mxGeometry height="90" width="240" x="-680" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="op3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ОП-3.&#xa;Расчёт и приём оплаты" vertex="1">
+          <mxGeometry height="90" width="240" x="-380" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="op4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ОП-4.&#xa;Пост-сервисное сопровождение" vertex="1">
+          <mxGeometry height="90" width="240" x="-80" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="in" parent="1" style="shape=step;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="Вход:&#xa;обращение клиента" vertex="1">
+          <mxGeometry height="60" width="100" x="-1130" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="out" parent="1" style="shape=step;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="Выход:&#xa;довольный клиент" vertex="1">
+          <mxGeometry height="60" width="110" x="190" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="in" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="op1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="op1" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="op2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="op2" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="op3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="op3" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="op4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="op4" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.209;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="out">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u2" edge="1" parent="1" source="up" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;" target="op2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u3" edge="1" parent="1" source="up" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;" target="op3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u4" edge="1" parent="1" source="up" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;" target="op4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G2gOQhI5LpcurBMMHwia-10" edge="1" parent="1" source="vp1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-855.5454545454545" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vp1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ВП-1.&#xa;Закупка расходных материалов и косметики" vertex="1">
+          <mxGeometry height="90" width="240" x="-980" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="G2gOQhI5LpcurBMMHwia-6" edge="1" parent="1" source="vp2" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="vp3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vp2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ВП-2.&#xa;Подбор и обучение персонала" vertex="1">
+          <mxGeometry height="90" width="240" x="-680" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="G2gOQhI5LpcurBMMHwia-7" edge="1" parent="1" source="vp3" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="vp4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vp3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ВП-3.&#xa;Бухгалтерский и налоговый учёт" vertex="1">
+          <mxGeometry height="90" width="240" x="-380" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="vp4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ВП-4.&#xa;Обслуживание оборудования и IT (CRM)" vertex="1">
+          <mxGeometry height="90" width="240" x="-80" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" edge="1" parent="1" source="vp1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="vp2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" edge="1" parent="1" source="vp2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;" target="op2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" edge="1" parent="1" source="vp3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;" target="op3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" edge="1" parent="1" source="vp4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;" target="op4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G2gOQhI5LpcurBMMHwia-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" target="lblmain" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1060" y="510" as="sourcePoint" />
+            <mxPoint x="260" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lblmain" parent="1" style="text;html=1;fontSize=12;fontStyle=2;align=left;" value="Основные процессы (цепочка создания ценности)" vertex="1">
+          <mxGeometry height="60" width="200" x="-1160" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="G2gOQhI5LpcurBMMHwia-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1130" y="720" as="sourcePoint" />
+            <mxPoint x="-990" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G2gOQhI5LpcurBMMHwia-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="up" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-860" y="180" as="sourcePoint" />
+            <mxPoint x="-860" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G2gOQhI5LpcurBMMHwia-14" edge="1" parent="1" source="op1" style="endArrow=none;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-880" y="370" as="sourcePoint" />
+            <mxPoint x="-860" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2I3jtOw1uCBHaJzL011X-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&#xa;&lt;span class=&quot;&quot; style=&quot;color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(21, 21, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;Схема бизнес-процессов верхнего уровня СПА-салона «Harmony»&lt;/span&gt;&lt;br style=&quot;color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(21, 21, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span class=&quot;&quot; style=&quot;color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(21, 21, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;Вид деятельности: бытовые спа-услуги. Направление бизнеса: услуги красоты&lt;/span&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="100" width="830" x="-850" y="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Таблица ОП" id="page2">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="2000" pageHeight="900">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tt" value="Основные характеристики ОСНОВНЫХ бизнес-процессов СПА-салона «Harmony»" style="text;html=1;fontSize=16;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="400" y="10" width="1200" height="30" as="geometry" />
+        </mxCell>
+        <!-- Шапка таблицы: 7 колонок -->
+        <mxCell id="h0" value="Название процесса" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4472c4;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="60" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" value="Владелец процесса (менеджер — название штатной единицы)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4472c4;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="60" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" value="Вход (преобразуемый ресурс)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4472c4;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="60" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" value="Выход (преобразованный ресурс)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4472c4;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="60" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" value="Ограничение (ресурс по управлению)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4472c4;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="60" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h5" value="Ресурс обеспечивающий" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4472c4;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="60" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h6" value="Критерий эффективности процесса" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4472c4;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="60" width="240" height="80" as="geometry" />
+        </mxCell>
+        <!-- Строка ОП-1 -->
+        <mxCell id="r1c0" value="ОП-1. Приём и консультирование клиента" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="140" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c1" value="Администратор ресепшн" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="140" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c2" value="Обращение клиента (звонок, заявка с сайта, сообщение в соцсетях)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="140" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c3" value="Запись клиента в CRM (подтверждённое время и услуга)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="140" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c4" value="Скрипт общения, прайс-лист, регламент записи" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="140" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c5" value="CRM-система, телефон, ПК" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="140" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c6" value="Время ответа ≤ 30 сек; конверсия заявки в запись ≥ 70%" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="140" width="240" height="90" as="geometry" />
+        </mxCell>
+        <!-- Строка ОП-2 -->
+        <mxCell id="r2c0" value="ОП-2. Оказание спа-процедуры" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="230" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c1" value="Мастер-специалист (косметолог, массажист)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="230" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c2" value="Запись в CRM, карта клиента, расходные материалы и косметика" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="230" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c3" value="Оказанная услуга, заполненная карта клиента, рекомендации" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="230" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c4" value="СанПиН, протоколы процедур, стандарты сервиса" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="230" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c5" value="Кабинет, оборудование, косметика, обучение мастера" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="230" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c6" value="Удовлетворённость клиента ≥ 4,8/5; выполнение плана процедур 100%" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="230" width="240" height="90" as="geometry" />
+        </mxCell>
+        <!-- Строка ОП-3 -->
+        <mxCell id="r3c0" value="ОП-3. Расчёт и приём оплаты" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="320" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c1" value="Администратор / кассир" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="320" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c2" value="Оказанная услуга, прайс, данные клиента" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="320" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c3" value="Оплата, кассовый чек, закрытая смена в CRM" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="320" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c4" value="ФЗ-54 о применении ККТ, прайс-лист, регламент скидок" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="320" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c5" value="Касса, POS-терминал, эквайринг, 1С" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="320" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c6" value="Точность расчётов 100%; отсутствие расхождений в кассе" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="320" width="240" height="90" as="geometry" />
+        </mxCell>
+        <!-- Строка ОП-4 -->
+        <mxCell id="r4c0" value="ОП-4. Пост-сервисное сопровождение" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="410" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c1" value="Администратор / маркетолог" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="410" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c2" value="Контакты клиента, данные CRM, отзыв после визита" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="410" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c3" value="Отзыв клиента, повторная запись, программа лояльности" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="410" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c4" value="Регламент работы с отзывами, скрипт обзвона, 152-ФЗ о перс. данных" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="410" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c5" value="CRM, телефония, рассылки, соцсети" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="410" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c6" value="Доля повторных визитов ≥ 60%; NPS ≥ 70" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="410" width="240" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="IDEF0 A-0 Контекст" id="h4TwJ8GTTlGLf75bWrYo">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="826" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=14;fontStyle=1;align=center;" value="Контекстная диаграмма IDEF0 — СПА-салон (вид деятельности: бытовые спа-услуги)" vertex="1">
+          <mxGeometry height="30" width="800" x="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;fontSize=14;fontStyle=1;" value="Деятельность СПА-салона" vertex="1">
+          <mxGeometry height="130" width="260" x="460" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="in1" parent="1" style="text;html=1;fontSize=11;align=center;" value="Запросы клиентов (звонок, сайт, соцсети)" vertex="1">
+          <mxGeometry height="40" width="180" x="80" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="arr1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="380" as="sourcePoint" />
+            <mxPoint x="460" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="in2" parent="1" style="text;html=1;fontSize=11;align=center;" value="Расходные материалы и косметика" vertex="1">
+          <mxGeometry height="40" width="180" x="80" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="arr2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="440" as="sourcePoint" />
+            <mxPoint x="460" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="out1" parent="1" style="text;html=1;fontSize=11;align=center;" value="Оказанная спа-услуга" vertex="1">
+          <mxGeometry height="40" width="180" x="920" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="arr3" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="380" as="sourcePoint" />
+            <mxPoint x="920" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="out2" parent="1" style="text;html=1;fontSize=11;align=center;" value="Отзыв клиента, повторная запись" vertex="1">
+          <mxGeometry height="40" width="180" x="920" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="arr4" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="440" as="sourcePoint" />
+            <mxPoint x="920" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="up1" parent="1" style="text;html=1;fontSize=11;align=center;" value="Законы РФ, СанПиН" vertex="1">
+          <mxGeometry height="40" width="180" x="380" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="arrU1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="220" as="sourcePoint" />
+            <mxPoint x="470" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="up2" parent="1" style="text;html=1;fontSize=11;align=center;" value="Стандарты сервиса, прайс-лист" vertex="1">
+          <mxGeometry height="40" width="180" x="620" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="arrU2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="220" as="sourcePoint" />
+            <mxPoint x="710" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mech1" parent="1" style="text;html=1;fontSize=11;align=center;" value="Персонал: администратор, мастера" vertex="1">
+          <mxGeometry height="40" width="220" x="360" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="arrM1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="550" as="sourcePoint" />
+            <mxPoint x="470" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mech2" parent="1" style="text;html=1;fontSize=11;align=center;" value="Оборудование, кабинеты, CRM" vertex="1">
+          <mxGeometry height="40" width="220" x="600" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="arrM2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="550" as="sourcePoint" />
+            <mxPoint x="710" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="num" parent="1" style="text;html=1;fontSize=11;fontStyle=1;align=right;" value="A-0" vertex="1">
+          <mxGeometry height="20" width="60" x="1050" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="IDEF0 A0 Декомпозиция" id="jKXnYYhOm0bwUy0sF0IH">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1400" pageHeight="826" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=14;fontStyle=1;align=center;" value="Декомпозиция IDEF0 — уровень A0 (основные процессы СПА-салона)" vertex="1">
+          <mxGeometry height="30" width="800" x="300" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="upline1" parent="1" style="text;html=1;fontSize=10;align=center;" value="Законы РФ, СанПиН" vertex="1">
+          <mxGeometry height="30" width="160" x="200" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="upline2" parent="1" style="text;html=1;fontSize=10;align=center;" value="Стандарты сервиса" vertex="1">
+          <mxGeometry height="30" width="160" x="600" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="upline3" parent="1" style="text;html=1;fontSize=10;align=center;" value="Прайс-лист, регламент скидок" vertex="1">
+          <mxGeometry height="30" width="180" x="1000" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inLeft" parent="1" style="text;html=1;fontSize=11;align=center;" value="Обращение клиента" vertex="1">
+          <mxGeometry height="40" width="140" x="20" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="A1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;" value="A1. Приём и консультирование клиента" vertex="1">
+          <mxGeometry height="80" width="200" x="200" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="A2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;" value="A2. Оказание спа-процедуры" vertex="1">
+          <mxGeometry height="80" width="200" x="500" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="A3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;" value="A3. Расчёт и приём оплаты" vertex="1">
+          <mxGeometry height="80" width="200" x="800" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="A4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;" value="A4. Пост-сервисное сопровождение" vertex="1">
+          <mxGeometry height="80" width="220" x="1100" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ea1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="420" as="sourcePoint" />
+            <mxPoint x="200" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ea2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="420" as="sourcePoint" />
+            <mxPoint x="500" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ea3" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="420" as="sourcePoint" />
+            <mxPoint x="800" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ea4" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1000" y="420" as="sourcePoint" />
+            <mxPoint x="1100" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="outRight" parent="1" style="text;html=1;fontSize=11;align=center;" value="Довольный клиент, повторная запись" vertex="1">
+          <mxGeometry height="40" width="70" x="1400" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="ea5" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1320" y="420" as="sourcePoint" />
+            <mxPoint x="1330" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ua1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="110" as="sourcePoint" />
+            <mxPoint x="280" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ua2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="110" as="sourcePoint" />
+            <mxPoint x="600" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ua3" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1090" y="110" as="sourcePoint" />
+            <mxPoint x="900" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ua4" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1090" y="110" as="sourcePoint" />
+            <mxPoint x="1210" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mechA1" parent="1" style="text;html=1;fontSize=10;align=center;" value="Администратор" vertex="1">
+          <mxGeometry height="30" width="120" x="240" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="mechA2" parent="1" style="text;html=1;fontSize=10;align=center;" value="Мастер-специалист" vertex="1">
+          <mxGeometry height="30" width="140" x="540" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="mechA3" parent="1" style="text;html=1;fontSize=10;align=center;" value="Кассир" vertex="1">
+          <mxGeometry height="30" width="100" x="850" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="mechA4" parent="1" style="text;html=1;fontSize=10;align=center;" value="Администратор, маркетолог" vertex="1">
+          <mxGeometry height="30" width="180" x="1130" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="ma1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="600" as="sourcePoint" />
+            <mxPoint x="300" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ma2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="600" as="sourcePoint" />
+            <mxPoint x="600" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ma3" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="600" as="sourcePoint" />
+            <mxPoint x="900" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ma4" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1220" y="600" as="sourcePoint" />
+            <mxPoint x="1210" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="numA0" parent="1" style="text;html=1;fontSize=11;fontStyle=1;align=right;" value="A0" vertex="1">
+          <mxGeometry height="20" width="50" x="1330" y="760" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="IDEF0 A2 Декомпозиция 2 ур." id="cDk_c2TXHnRM2s5IHtB7">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1400" pageHeight="826" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=14;fontStyle=1;align=center;" value="Декомпозиция IDEF0 — уровень A2 (процесс «Оказание спа-процедуры»)" vertex="1">
+          <mxGeometry height="30" width="850" x="280" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="up1" parent="1" style="text;html=1;fontSize=10;align=center;" value="СанПиН, протоколы процедур" vertex="1">
+          <mxGeometry height="30" width="200" x="180" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="up2" parent="1" style="text;html=1;fontSize=10;align=center;" value="Стандарты сервиса" vertex="1">
+          <mxGeometry height="30" width="180" x="580" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="up3" parent="1" style="text;html=1;fontSize=10;align=center;" value="Рекомендации по уходу" vertex="1">
+          <mxGeometry height="30" width="200" x="920" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="in" parent="1" style="text;html=1;fontSize=10;align=center;" value="Запись клиента, карта клиента, материалы" vertex="1">
+          <mxGeometry height="50" width="150" x="-20" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="A21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;" value="A2.1. Подготовка рабочего места и материалов" vertex="1">
+          <mxGeometry height="80" width="200" x="200" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="A22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;" value="A2.2. Проведение процедуры" vertex="1">
+          <mxGeometry height="80" width="200" x="500" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="A23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;" value="A2.3. Контроль состояния клиента" vertex="1">
+          <mxGeometry height="80" width="200" x="800" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="A24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#c2185b;" value="A2.4. Завершение процедуры и рекомендации" vertex="1">
+          <mxGeometry height="80" width="220" x="1100" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="420" as="sourcePoint" />
+            <mxPoint x="200" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="420" as="sourcePoint" />
+            <mxPoint x="500" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="420" as="sourcePoint" />
+            <mxPoint x="800" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1000" y="420" as="sourcePoint" />
+            <mxPoint x="1100" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="out" parent="1" style="text;html=1;fontSize=10;align=center;" value="Оказанная услуга, рекомендации, заполненная карта" vertex="1">
+          <mxGeometry height="60" width="60" x="1440" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1320" y="420" as="sourcePoint" />
+            <mxPoint x="1340" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="110" as="sourcePoint" />
+            <mxPoint x="280" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="110" as="sourcePoint" />
+            <mxPoint x="600" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u3" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="110" as="sourcePoint" />
+            <mxPoint x="900" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u4" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="110" as="sourcePoint" />
+            <mxPoint x="1210" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" parent="1" style="text;html=1;fontSize=10;align=center;" value="Мастер-специалист" vertex="1">
+          <mxGeometry height="30" width="140" x="230" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="text;html=1;fontSize=10;align=center;" value="Мастер-специалист" vertex="1">
+          <mxGeometry height="30" width="140" x="530" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="text;html=1;fontSize=10;align=center;" value="Мастер-специалист" vertex="1">
+          <mxGeometry height="30" width="140" x="830" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="text;html=1;fontSize=10;align=center;" value="Мастер-специалист, администратор" vertex="1">
+          <mxGeometry height="30" width="180" x="1120" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="mm1" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="600" as="sourcePoint" />
+            <mxPoint x="300" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mm2" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="600" as="sourcePoint" />
+            <mxPoint x="600" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mm3" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="600" as="sourcePoint" />
+            <mxPoint x="900" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mm4" edge="1" parent="1" style="endArrow=classic;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1210" y="600" as="sourcePoint" />
+            <mxPoint x="1210" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="numA2" parent="1" style="text;html=1;fontSize=11;fontStyle=1;align=right;" value="A2" vertex="1">
+          <mxGeometry height="20" width="50" x="1330" y="760" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

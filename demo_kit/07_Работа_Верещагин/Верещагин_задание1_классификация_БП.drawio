@@ -1,0 +1,264 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" pages="2">
+  <diagram id="processes" name="1. Схема верхнего уровня">
+    <mxGraphModel dx="1437" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=20;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;" value="&lt;b&gt;Международная стоматология: организация поездок граждан России на стоматологическое лечение в Китае&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px;font-weight:normal&quot;&gt;Схема бизнес-процессов верхнего уровня&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="1140" x="30" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mgmt_label" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fillColor=none;strokeColor=none;" value="&lt;b&gt;ПРОЦЕССЫ УПРАВЛЕНИЯ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;font-weight:normal&quot;&gt;задают правила, цели и контроль&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="210" x="30" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="core_label" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fillColor=none;strokeColor=none;" value="&lt;b&gt;ОСНОВНЫЕ ПРОЦЕССЫ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;font-weight:normal&quot;&gt;цепочка создания ценности для пациента&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="210" x="30" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="sup_label" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fillColor=none;strokeColor=none;" value="&lt;b&gt;ВСПОМОГАТЕЛЬНЫЕ ПРОЦЕССЫ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;font-weight:normal&quot;&gt;обеспечивают выполнение основных процессов&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="30" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Стратегическое управление&lt;br&gt;и развитие сети клиник" vertex="1">
+          <mxGeometry height="78" width="190" x="280" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Управление качеством,&lt;br&gt;рисками и соответствием" vertex="1">
+          <mxGeometry height="78" width="190" x="505" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Финансовое управление&lt;br&gt;и расчёты" vertex="1">
+          <mxGeometry height="78" width="190" x="730" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Маркетинг и управление&lt;br&gt;клиентским сервисом" vertex="1">
+          <mxGeometry height="78" width="190" x="955" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="Привлечение и первичная&lt;br&gt;квалификация пациента" vertex="1">
+          <mxGeometry height="92" width="190" x="275" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="Медицинская консультация&lt;br&gt;и план лечения" vertex="1">
+          <mxGeometry height="92" width="190" x="500" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="Организация поездки&lt;br&gt;и записи в клинику Китая" vertex="1">
+          <mxGeometry height="92" width="190" x="725" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="Сопровождение лечения&lt;br&gt;в Китае" vertex="1">
+          <mxGeometry height="92" width="190" x="950" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="Постлечебное сопровождение&lt;br&gt;и контроль результата" vertex="1">
+          <mxGeometry height="92" width="190" x="1175" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="in" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=12;fontColor=#555555;fillColor=none;strokeColor=none;" value="Запрос пациента" vertex="1">
+          <mxGeometry height="28" width="110" x="255" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="out" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=12;fontColor=#555555;fillColor=none;strokeColor=none;" value="Лояльный пациент&lt;br&gt;и повторные обращения" vertex="1">
+          <mxGeometry height="35" width="180" x="1145" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#fff2cc;strokeColor=#d6b656;" value="CRM, сайт и&lt;br&gt;защита данных" vertex="1">
+          <mxGeometry height="78" width="170" x="275" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#fff2cc;strokeColor=#d6b656;" value="Перевод и&lt;br&gt;межкультурная коммуникация" vertex="1">
+          <mxGeometry height="78" width="180" x="475" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#fff2cc;strokeColor=#d6b656;" value="Виза, билеты,&lt;br&gt;трансфер и проживание" vertex="1">
+          <mxGeometry height="78" width="190" x="685" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#fff2cc;strokeColor=#d6b656;" value="Юридическое&lt;br&gt;и страховое обеспечение" vertex="1">
+          <mxGeometry height="78" width="180" x="905" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=1.5;fillColor=#fff2cc;strokeColor=#d6b656;" value="IT, HR и&lt;br&gt;административная поддержка" vertex="1">
+          <mxGeometry height="78" width="190" x="1115" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2.5;endArrow=block;" target="p2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2.5;endArrow=block;" target="p3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2.5;endArrow=block;" target="p4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2.5;endArrow=block;" target="p5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ein" edge="1" parent="1" source="in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;" target="p1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eout" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;" target="out" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em1" edge="1" parent="1" source="m1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em2" edge="1" parent="1" source="m2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em3" edge="1" parent="1" source="m3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em4" edge="1" parent="1" source="m4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em5" edge="1" parent="1" source="m4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es1" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es3" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es4" edge="1" parent="1" source="s4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es5" edge="1" parent="1" source="s5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;dashed=1;endArrow=block;" target="p5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=12;fontColor=#555555;fillColor=none;strokeColor=none;" value="Сплошная стрелка — последовательность создания ценности &amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp; Пунктирная стрелка — управление или обеспечение" vertex="1">
+          <mxGeometry height="35" width="900" x="280" y="760" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="characteristics" name="2. Характеристики основных процессов">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title2" value="&lt;b&gt;Международная стоматология: основные характеристики процессов организации лечения в Китае&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=19;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="25" y="20" width="1550" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle2" value="Вход — преобразуемый ресурс; выход — преобразованный ресурс; ограничение — управляемое условие/ресурс процесса" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=12;fontColor=#555555;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="25" y="90" width="1550" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h0" value="Название процесса" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4f81bd;fontColor=#ffffff;strokeColor=#ffffff;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="25" y="140" width="220" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" value="Владелец процесса&lt;br&gt;(штатная единица)" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4f81bd;fontColor=#ffffff;strokeColor=#ffffff;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="245" y="140" width="170" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" value="Вход&lt;br&gt;(преобразуемый ресурс)" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4f81bd;fontColor=#ffffff;strokeColor=#ffffff;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="415" y="140" width="215" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" value="Выход&lt;br&gt;(преобразованный ресурс)" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4f81bd;fontColor=#ffffff;strokeColor=#ffffff;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="140" width="215" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" value="Ограничение&lt;br&gt;(ресурс по управлению)" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4f81bd;fontColor=#ffffff;strokeColor=#ffffff;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="845" y="140" width="235" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="h5" value="Ресурс обеспечивающий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4f81bd;fontColor=#ffffff;strokeColor=#ffffff;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="140" width="250" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="h6" value="Критерий эффективности процесса" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4f81bd;fontColor=#ffffff;strokeColor=#ffffff;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="140" width="245" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c0" value="1. Привлечение и первичная квалификация пациента" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="25" y="198" width="220" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c1" value="Руководитель отдела продаж / менеджер по работе с пациентами" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="245" y="198" width="170" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c2" value="Обращение потенциального пациента; сведения о жалобах и ожиданиях" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="415" y="198" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c3" value="Квалифицированный лид; заполненная карточка пациента; согласие на обработку данных" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="630" y="198" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c4" value="Рекламный бюджет; требования законодательства РФ о персональных данных; язык коммуникации" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="845" y="198" width="235" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c5" value="Сайт, CRM, рекламные каналы, оператор/менеджер, скрипты консультации" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="198" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r0c6" value="Доля обращений, перешедших в консультацию; время первого ответа; стоимость квалифицированного лида" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="198" width="245" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c0" value="2. Медицинская консультация и план лечения" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="25" y="328" width="220" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c1" value="Медицинский координатор / врач-куратор" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="245" y="328" width="170" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c2" value="Медицинские документы, снимки, описание проблемы, запрос пациента" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="415" y="328" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c3" value="Согласованный предварительный план лечения; смета; информированное решение пациента" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="630" y="328" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c4" value="Дистанционный формат; полнота диагностических данных; стандарты клиники Китая; бюджет пациента" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="845" y="328" width="235" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c5" value="Врач-куратор, китайский врач, переводчик, защищённый канал передачи документов" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="328" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c6" value="Доля согласованных планов; срок подготовки плана; отсутствие критических уточнений после визита" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="328" width="245" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c0" value="3. Организация поездки и записи в клинику Китая" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="25" y="458" width="220" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c1" value="Координатор поездки" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="245" y="458" width="170" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c2" value="Подтверждённый план лечения; паспортные данные; даты и бюджет поездки" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="415" y="458" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c3" value="Подтверждённая запись; маршрут; билеты/трансфер/проживание; пакет документов" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="630" y="458" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c4" value="Визовый режим; расписание клиники; требования к документам; курс валют; доступность рейсов" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="845" y="458" width="235" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c5" value="Партнёрская клиника, визовый специалист, тревел-оператор, отель, транспортный подрядчик" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="458" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c6" value="Доля поездок, организованных без сбоев; соблюдение сроков; точность сметы" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="458" width="245" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c0" value="4. Сопровождение лечения в Китае" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="25" y="588" width="220" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c1" value="Старший медицинский координатор / куратор пациента" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="245" y="588" width="170" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c2" value="Пациент, план лечения, расписание процедур, медицинские назначения" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="415" y="588" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c3" value="Полученные стоматологические услуги; переведённые рекомендации; решённые организационные вопросы" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="630" y="588" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c4" value="Медицинские противопоказания; расписание врача; качество перевода; экстренные ситуации" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="845" y="588" width="235" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c5" value="Клиника и врачи, переводчик, сопровождающий, локальный транспорт, канал экстренной связи" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="588" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c6" value="Соблюдение плана лечения; удовлетворённость пациента; отсутствие необработанных инцидентов; соблюдение сроков" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#f7fbfd;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="588" width="245" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c0" value="5. Постлечебное сопровождение и контроль результата" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="25" y="718" width="220" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c1" value="Менеджер клиентского сервиса / медицинский координатор" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="245" y="718" width="170" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c2" value="Выписка, рекомендации, обратная связь пациента, фото/контрольные данные" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="415" y="718" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c3" value="Закрытая карта поездки; контроль состояния; рекомендации по наблюдению в РФ; повторная запись при необходимости" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="630" y="718" width="215" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c4" value="Дистанционность контроля; соблюдение пациентом рекомендаций; доступность врача для консультации" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="845" y="718" width="235" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c5" value="CRM, телемедицинский канал, врач-куратор, служба клиентского сервиса" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="718" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c6" value="Доля проведённых контрольных контактов; оценка удовлетворённости; число повторных обращений; скорость реакции на жалобу" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#eaf2f8;strokeColor=#b7c9d6;strokeWidth=1;spacingTop=7;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="718" width="245" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="foot2" value="Примечание: процессы описаны с позиции компании-организатора международного стоматологического лечения; медицинские решения принимает лицензированная клиника и лечащий врач." style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=12;fontColor=#555555;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="25" y="865" width="1550" height="35" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

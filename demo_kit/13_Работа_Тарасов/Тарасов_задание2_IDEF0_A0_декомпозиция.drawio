@@ -1,0 +1,45 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="amazon-decomp" name="Декомпозиция Amazon">
+    <mxGraphModel dx="2038" dy="1185" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#222222;" value="ДЕКОМПОЗИЦИЯ ФУНКЦИИ «УПРАВЛЕНИЕ ВЫПОЛНЕНИЕМ ЗАКАЗОВ AMAZON»" vertex="1">
+          <mxGeometry height="45" width="1000" x="300" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#1a73e8;fillColor=#d9eaff;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;" value="A1&#xa;ПРИЁМ И ОБРАБОТКА&#xa;ЗАКАЗОВ" vertex="1">
+          <mxGeometry height="130" width="220" x="80" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#1a73e8;fillColor=#d9eaff;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;" value="A2&#xa;УПРАВЛЕНИЕ&#xa;ЗАПАСАМИ" vertex="1">
+          <mxGeometry height="130" width="220" x="430" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#1a73e8;fillColor=#d9eaff;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;" value="A3&#xa;КОМПЛЕКТАЦИЯ&#xa;И УПАКОВКА" vertex="1">
+          <mxGeometry height="130" width="220" x="870" y="172.5" as="geometry" />
+        </mxCell>
+        <mxCell id="XXP9R4LR2f0npVWdF0xt-1" edge="1" parent="1" source="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="a5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXP9R4LR2f0npVWdF0xt-2" connectable="0" parent="XXP9R4LR2f0npVWdF0xt-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Получение обратной связи&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.087" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#1a73e8;fillColor=#d9eaff;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;" value="A4&#xa;ОРГАНИЗАЦИЯ&#xa;ДОСТАВКИ" vertex="1">
+          <mxGeometry height="130" width="220" x="1300" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#1a73e8;fillColor=#d9eaff;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" value="A5&#xa;ОБРАБОТКА ВОЗВРАТОВ&#xa;И ОБСЛУЖИВАНИЕ" vertex="1">
+          <mxGeometry height="130" width="250" x="740" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeWidth=2;fontSize=11;" target="a2" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Данные заказа&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeWidth=2;fontSize=11;" target="a3" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Подтверждение заказа&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeWidth=2;fontSize=11;" target="a4" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Упаковка&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;заказ&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

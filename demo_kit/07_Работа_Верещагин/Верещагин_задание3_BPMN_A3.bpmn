@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+                  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+                  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+                  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  id="Definitions_A3" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:collaboration id="Collaboration_A3">
+    <bpmn:participant id="Participant_Company" name="Компания-организатор" processRef="Process_A3"/>
+  </bpmn:collaboration>
+
+  <bpmn:process id="Process_A3" name="A3. Организовать поездку и запись в клинику Китая" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_A3">
+      <bpmn:lane id="Lane_Patient" name="Пациент">
+        <bpmn:flowNodeRef>Task_Confirm</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Coordinator" name="Координатор поездки">
+        <bpmn:flowNodeRef>StartEvent_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Agree</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gateway_Params</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Docs</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gateway_Docs</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Route</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>EndEvent_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Clarify</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_RequestDocs</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Partners" name="Партнёры: виза / клиника / тревел">
+        <bpmn:flowNodeRef>Task_Book</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gateway_Booking</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Alternatives</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+
+    <bpmn:startEvent id="StartEvent_1" name="Согласованный план лечения и смета; паспортные данные, даты и бюджет">
+      <bpmn:outgoing>Flow_Start_Agree</bpmn:outgoing>
+    </bpmn:startEvent>
+
+    <bpmn:task id="Task_Agree" name="Согласовать параметры поездки и бюджет">
+      <bpmn:incoming>Flow_Start_Agree</bpmn:incoming>
+      <bpmn:incoming>Flow_Clarify_Agree</bpmn:incoming>
+      <bpmn:outgoing>Flow_Agree_Params</bpmn:outgoing>
+    </bpmn:task>
+
+    <bpmn:exclusiveGateway id="Gateway_Params" name="Параметры согласованы?" default="Flow_Params_No">
+      <bpmn:incoming>Flow_Agree_Params</bpmn:incoming>
+      <bpmn:outgoing>Flow_Params_Yes</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Params_No</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+
+    <bpmn:task id="Task_Docs" name="Подготовить визовые и медицинские документы">
+      <bpmn:incoming>Flow_Params_Yes</bpmn:incoming>
+      <bpmn:incoming>Flow_RequestDocs_Docs</bpmn:incoming>
+      <bpmn:outgoing>Flow_Docs_Check</bpmn:outgoing>
+    </bpmn:task>
+
+    <bpmn:exclusiveGateway id="Gateway_Docs" name="Документы полные?" default="Flow_Docs_No">
+      <bpmn:incoming>Flow_Docs_Check</bpmn:incoming>
+      <bpmn:outgoing>Flow_Docs_Yes</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Docs_No</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+
+    <bpmn:task id="Task_Book" name="Забронировать услуги и подтвердить запись в клинику">
+      <bpmn:incoming>Flow_Docs_Yes</bpmn:incoming>
+      <bpmn:incoming>Flow_Alternatives_Book</bpmn:incoming>
+      <bpmn:outgoing>Flow_Book_Check</bpmn:outgoing>
+    </bpmn:task>
+
+    <bpmn:exclusiveGateway id="Gateway_Booking" name="Запись и брони подтверждены?" default="Flow_Booking_No">
+      <bpmn:incoming>Flow_Book_Check</bpmn:incoming>
+      <bpmn:outgoing>Flow_Booking_Yes</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Booking_No</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+
+    <bpmn:task id="Task_Confirm" name="Подтвердить поездку и оплатить услуги">
+      <bpmn:incoming>Flow_Booking_Yes</bpmn:incoming>
+      <bpmn:outgoing>Flow_Confirm_Route</bpmn:outgoing>
+    </bpmn:task>
+
+    <bpmn:task id="Task_Route" name="Сформировать маршрут и передать пакет пациенту">
+      <bpmn:incoming>Flow_Confirm_Route</bpmn:incoming>
+      <bpmn:outgoing>Flow_Route_End</bpmn:outgoing>
+    </bpmn:task>
+
+    <bpmn:endEvent id="EndEvent_1" name="Подтверждённая поездка: запись, маршрут и пакет документов">
+      <bpmn:incoming>Flow_Route_End</bpmn:incoming>
+    </bpmn:endEvent>
+
+    <bpmn:task id="Task_Clarify" name="Уточнить параметры с пациентом">
+      <bpmn:incoming>Flow_Params_No</bpmn:incoming>
+      <bpmn:outgoing>Flow_Clarify_Agree</bpmn:outgoing>
+    </bpmn:task>
+
+    <bpmn:task id="Task_RequestDocs" name="Запросить недостающие документы">
+      <bpmn:incoming>Flow_Docs_No</bpmn:incoming>
+      <bpmn:outgoing>Flow_RequestDocs_Docs</bpmn:outgoing>
+    </bpmn:task>
+
+    <bpmn:task id="Task_Alternatives" name="Подобрать альтернативные даты/рейсы">
+      <bpmn:incoming>Flow_Booking_No</bpmn:incoming>
+      <bpmn:outgoing>Flow_Alternatives_Book</bpmn:outgoing>
+    </bpmn:task>
+
+    <bpmn:sequenceFlow id="Flow_Start_Agree" sourceRef="StartEvent_1" targetRef="Task_Agree"/>
+    <bpmn:sequenceFlow id="Flow_Agree_Params" sourceRef="Task_Agree" targetRef="Gateway_Params"/>
+    <bpmn:sequenceFlow id="Flow_Params_Yes" name="Да" sourceRef="Gateway_Params" targetRef="Task_Docs">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">${paramsAgreed}</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Params_No" name="Нет" sourceRef="Gateway_Params" targetRef="Task_Clarify"/>
+    <bpmn:sequenceFlow id="Flow_Clarify_Agree" sourceRef="Task_Clarify" targetRef="Task_Agree"/>
+    <bpmn:sequenceFlow id="Flow_Docs_Check" sourceRef="Task_Docs" targetRef="Gateway_Docs"/>
+    <bpmn:sequenceFlow id="Flow_Docs_Yes" name="Да" sourceRef="Gateway_Docs" targetRef="Task_Book">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">${docsComplete}</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Docs_No" name="Нет" sourceRef="Gateway_Docs" targetRef="Task_RequestDocs"/>
+    <bpmn:sequenceFlow id="Flow_RequestDocs_Docs" sourceRef="Task_RequestDocs" targetRef="Task_Docs"/>
+    <bpmn:sequenceFlow id="Flow_Book_Check" sourceRef="Task_Book" targetRef="Gateway_Booking"/>
+    <bpmn:sequenceFlow id="Flow_Booking_Yes" name="Да" sourceRef="Gateway_Booking" targetRef="Task_Confirm">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">${bookingConfirmed}</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Booking_No" name="Нет" sourceRef="Gateway_Booking" targetRef="Task_Alternatives"/>
+    <bpmn:sequenceFlow id="Flow_Alternatives_Book" sourceRef="Task_Alternatives" targetRef="Task_Book"/>
+    <bpmn:sequenceFlow id="Flow_Confirm_Route" sourceRef="Task_Confirm" targetRef="Task_Route"/>
+    <bpmn:sequenceFlow id="Flow_Route_End" sourceRef="Task_Route" targetRef="EndEvent_1"/>
+  </bpmn:process>
+
+  <bpmndi:BPMNDiagram id="BPMNDiagram_A3">
+    <bpmndi:BPMNPlane id="BPMNPlane_A3" bpmnElement="Collaboration_A3">
+      <bpmndi:BPMNShape id="Participant_Company_di" bpmnElement="Participant_Company" isHorizontal="true">
+        <dc:Bounds x="80" y="130" width="1680" height="820"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Patient_di" bpmnElement="Lane_Patient" isHorizontal="true">
+        <dc:Bounds x="120" y="170" width="1640" height="160"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Coordinator_di" bpmnElement="Lane_Coordinator" isHorizontal="true">
+        <dc:Bounds x="120" y="330" width="1640" height="320"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Partners_di" bpmnElement="Lane_Partners" isHorizontal="true">
+        <dc:Bounds x="120" y="650" width="1640" height="300"/>
+      </bpmndi:BPMNShape>
+
+      <bpmndi:BPMNShape id="StartEvent_1_di" bpmnElement="StartEvent_1">
+        <dc:Bounds x="240" y="450" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Agree_di" bpmnElement="Task_Agree">
+        <dc:Bounds x="310" y="420" width="150" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Params_di" bpmnElement="Gateway_Params" isMarkerVisible="true">
+        <dc:Bounds x="500" y="435" width="50" height="50"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Docs_di" bpmnElement="Task_Docs">
+        <dc:Bounds x="600" y="420" width="160" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Docs_di" bpmnElement="Gateway_Docs" isMarkerVisible="true">
+        <dc:Bounds x="790" y="435" width="50" height="50"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Book_di" bpmnElement="Task_Book">
+        <dc:Bounds x="880" y="670" width="170" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Booking_di" bpmnElement="Gateway_Booking" isMarkerVisible="true">
+        <dc:Bounds x="1090" y="685" width="50" height="50"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Confirm_di" bpmnElement="Task_Confirm">
+        <dc:Bounds x="1180" y="220" width="170" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Route_di" bpmnElement="Task_Route">
+        <dc:Bounds x="1390" y="420" width="170" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_1_di" bpmnElement="EndEvent_1">
+        <dc:Bounds x="1610" y="450" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Clarify_di" bpmnElement="Task_Clarify">
+        <dc:Bounds x="500" y="540" width="150" height="60"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_RequestDocs_di" bpmnElement="Task_RequestDocs">
+        <dc:Bounds x="790" y="540" width="150" height="60"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Alternatives_di" bpmnElement="Task_Alternatives">
+        <dc:Bounds x="1090" y="740" width="170" height="60"/>
+      </bpmndi:BPMNShape>
+
+      <bpmndi:BPMNEdge id="Flow_Start_Agree_di" bpmnElement="Flow_Start_Agree">
+        <di:waypoint x="276" y="468"/>
+        <di:waypoint x="310" y="460"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Agree_Params_di" bpmnElement="Flow_Agree_Params">
+        <di:waypoint x="460" y="460"/>
+        <di:waypoint x="500" y="460"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Params_Yes_di" bpmnElement="Flow_Params_Yes">
+        <di:waypoint x="550" y="460"/>
+        <di:waypoint x="600" y="460"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Params_No_di" bpmnElement="Flow_Params_No">
+        <di:waypoint x="525" y="485"/>
+        <di:waypoint x="525" y="520"/>
+        <di:waypoint x="575" y="520"/>
+        <di:waypoint x="575" y="540"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Clarify_Agree_di" bpmnElement="Flow_Clarify_Agree">
+        <di:waypoint x="500" y="570"/>
+        <di:waypoint x="480" y="570"/>
+        <di:waypoint x="480" y="510"/>
+        <di:waypoint x="385" y="510"/>
+        <di:waypoint x="385" y="500"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Docs_Check_di" bpmnElement="Flow_Docs_Check">
+        <di:waypoint x="760" y="460"/>
+        <di:waypoint x="790" y="460"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Docs_Yes_di" bpmnElement="Flow_Docs_Yes">
+        <di:waypoint x="815" y="485"/>
+        <di:waypoint x="815" y="610"/>
+        <di:waypoint x="965" y="610"/>
+        <di:waypoint x="965" y="670"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Docs_No_di" bpmnElement="Flow_Docs_No">
+        <di:waypoint x="815" y="485"/>
+        <di:waypoint x="815" y="520"/>
+        <di:waypoint x="865" y="520"/>
+        <di:waypoint x="865" y="540"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_RequestDocs_Docs_di" bpmnElement="Flow_RequestDocs_Docs">
+        <di:waypoint x="790" y="570"/>
+        <di:waypoint x="770" y="570"/>
+        <di:waypoint x="770" y="510"/>
+        <di:waypoint x="680" y="510"/>
+        <di:waypoint x="680" y="500"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Book_Check_di" bpmnElement="Flow_Book_Check">
+        <di:waypoint x="1050" y="710"/>
+        <di:waypoint x="1090" y="710"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Booking_Yes_di" bpmnElement="Flow_Booking_Yes">
+        <di:waypoint x="1115" y="685"/>
+        <di:waypoint x="1115" y="620"/>
+        <di:waypoint x="1265" y="620"/>
+        <di:waypoint x="1265" y="300"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Booking_No_di" bpmnElement="Flow_Booking_No">
+        <di:waypoint x="1115" y="735"/>
+        <di:waypoint x="1115" y="738"/>
+        <di:waypoint x="1175" y="738"/>
+        <di:waypoint x="1175" y="740"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Alternatives_Book_di" bpmnElement="Flow_Alternatives_Book">
+        <di:waypoint x="1090" y="770"/>
+        <di:waypoint x="1070" y="770"/>
+        <di:waypoint x="1070" y="760"/>
+        <di:waypoint x="965" y="760"/>
+        <di:waypoint x="965" y="750"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Confirm_Route_di" bpmnElement="Flow_Confirm_Route">
+        <di:waypoint x="1350" y="260"/>
+        <di:waypoint x="1370" y="260"/>
+        <di:waypoint x="1370" y="400"/>
+        <di:waypoint x="1475" y="400"/>
+        <di:waypoint x="1475" y="420"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Route_End_di" bpmnElement="Flow_Route_End">
+        <di:waypoint x="1560" y="460"/>
+        <di:waypoint x="1610" y="460"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
